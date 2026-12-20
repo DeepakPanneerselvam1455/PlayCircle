@@ -1,0 +1,39 @@
+08  Repository layout
+Use one repository. Keep the web screens separate from rule packages so a rule correction reaches every way to play.
+playcircle/
+  apps/
+    web/
+      public/          icons, fonts, audio, manifest
+      src/
+        app/           router and providers
+        pages/         home, join, lobby, results, rules
+        components/    player list, timers, dialogs
+        games/         board and hand components
+        adapters/      offline, online, lan
+        stores/        session, settings, game view
+        workers/       chess computer
+        i18n/          interface translations
+        service-worker.ts
+      vite.config.ts
+    server/src/        online entry point and health route
+    lan-server/src/    network address, QR, local files
+  packages/
+    core/              player, clock, random, engine types
+    protocol/          event types and Zod schemas
+    multiplayer/       rooms, seats, retries, reconnect
+    storage/           save versions and migrations
+    game-cards/        classic and extreme presets
+    game-truth-or-dare/questions/
+    game-ludo/
+    game-snakes-ladders/
+    game-chess/
+    bots/              computer decisions
+  tests/               integration, offline, LAN, browser
+  docs/                rules, setup and release checklist
+  package.json
+  pnpm-workspace.yaml
+  pnpm-lock.yaml
+  tsconfig.base.json
+  .env.example
+Inside each game package
+Start with src/engine.ts, types.ts, rules.ts, player-view.ts and tests/. Add only game-specific modules such as capture.ts, stacking.ts or draw-claims.ts. Keep prompt packs in category folders with one JSON file per difficulty.

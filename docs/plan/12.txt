@@ -1,0 +1,10 @@
+12  Seat ownership and recovery
+Session policy for V0.2
+For online rooms, create a random opaque 32-byte session secret on the server. Deliver it through an HTTPS session endpoint as a Secure, HttpOnly, SameSite=Strict cookie scoped to the host. Bind its server-side digest to the room and seat. Check the request origin and session on the socket handshake. Limit the first release to one active seat per browser profile per service.
+Issue a new secret when granting control or reclaiming a seat. Atomically revoke the previous controller and its credential. On reconnect confirm control before displacing a live tab. Bind socket events to the current controller generation so a stale socket cannot act even when tabs share cookies.
+Refresh an active session before its proposed 12-hour absolute limit or require a new seat after expiry. Revoke on explicit leave, kick, room cleanup and replacement. A disconnected seat expires at the earlier of its session limit and the 120-second grace deadline. Do not log or embed secrets in URLs.
+Trusted LAN exception
+Plain HTTP cannot offer the same online protections. For local play use an independent, temporary credential in the joining tab’s session storage. Restrict the service to the chosen private interface and accepted origin. Clear the credential on exit. A reload of that tab can rejoin while authorized. Closing the tab can lose the seat. Warn about this before entry. Do not reuse cloud credentials on LAN.
+When another device is needed
+The MVP supports rejoining from the original browser context only. A future transfer can show a single-use QR authorization on the active device. Bind it to a seat, expire it after 30 seconds and revoke old control on redemption. Treat it separately from the ordinary room invitation.
+If the old phone is already dead, that transfer cannot start. Without a previously established recovery method, wait for seat expiry. A display name or a host’s guess is insufficient proof.

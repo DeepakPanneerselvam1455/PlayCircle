@@ -1,0 +1,12 @@
+15  Local database and save failures
+IndexedDB schema version 1
+Use one database per web origin. The installed HTTPS site and laptop address do not share storage. IDs are strings, times are integer milliseconds and counters are non-negative integers. Validate all state objects against the game’s versioned schema.
+profiles has primary key guestId. Store nickname, avatar, locale and theme as strings. Store music, effects and vibration as booleans.
+saves has primary key matchId. Index ownerGuestId and updatedAt. Store gameId, local player IDs, schemaVersion, rulesVersion and two state objects, current and nullable previous. Each snapshot includes revision, state and savedAt.
+results has primary key matchId. Index guestId and finishedAt. Store gameId, durationMs and an ordered array of guest IDs and placements. Compute local statistics from results to avoid double counting.
+promptHistory uses the compound key guestId, packId and promptId. Index shownAt. Keep seen IDs only when cross-session history is enabled. Never save answers, recordings or private exclusions.
+Write and recover
+Validate a new snapshot before starting the transaction. Rotate the last valid state into previous and write the new current state atomically. Display Saved only after commit. On migration, read and validate a copy and abort on an unsupported schema. Never overwrite a newer save with a stale tab’s revision.
+If storage fills, keep the last committed save and current live board. Show the last saved time and offer Retry, Manage History and Continue Unsaved. Ask before deleting local results. Warn before leaving with uncommitted progress. If no save remains after browser eviction, explain that local recovery is unavailable.
+Test cases
+Simulate a failed write, a corrupt latest revision, two invalid revisions, missing storage and a cancelled upgrade. In every case preserve readable data. Two snapshots on the same device cannot protect against a cleared browser profile.

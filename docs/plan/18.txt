@@ -1,0 +1,15 @@
+18  Truth or Dare
+Choose a group and comfort level
+Support friends, dating partners and married couples. Start with two or more players. Select a group, then Normal, Medium, Hard or Very Hard. The labels Dark and No Hides describe deeper conversations. Anyone can skip, change topics or stop without a penalty.
+Normal uses playful memories and simple performances.
+Medium adds mild embarrassment, affection or personal preferences.
+Hard explores regrets, fears and difficult conversations.
+Very Hard invites a vulnerable answer within agreed limits. Keep adult content opt-in for adults only.
+Run a round
+Pick a player by rotating turns, random selection, bottle or wheel. The player picks Truth or Dare. Filter the local pack by group, difficulty, language, age, player count, blocked topics and previously shown IDs. Choose once on the host and animate the same result for everyone.
+Show Complete, Replace and Skip. If the pool runs out, offer to restart it or change filters. Never silently relax exclusions. Finish after the agreed rounds or when players stop. For non-sensitive prompts only, optional points are 10, 20, 30 and 50 by level. Skipping always scores zero.
+Sample prompts
+Friends can share a funny misunderstanding or give a dramatic weather report about the room. Partners can describe a moment they felt appreciated or plan an imaginary date. Spouses can name a routine they would change or each offer one way to share a responsibility.
+Content plan
+Start with 10 truths and 10 dares for each of 12 combinations, giving 240 prompts. The later target is 100 of each per combination, or 2,400 total.
+Store ID, category, level, type, prompt, minimum age, minimum players, duration, tags and language. Track shown IDs only. Avoid prompts requiring secrets from devices, unsafe actions, forced physical contact or messaging outsiders.

@@ -1,0 +1,13 @@
+03  Budget and installation
+Staying within ₹0
+Use the free editions of the development tools and one free Render web service for the compiled site and real-time server. Use its supplied address. Keep billing disabled and do not add a payment method. If a provider requires payment, leave online deployment paused and keep offline and LAN play available.
+Development and game content cost ₹0 in planned fees. Use original or appropriately licensed sounds, fonts and artwork. Keep a list of licences.
+Same-device and LAN play require existing hardware, electricity and a network for LAN. No cloud service needs to run during these matches.
+Online play targets ₹0 within the provider’s free limits. Players still need internet access. Free hosting capacity and policies can change.
+Defer custom domains, paid servers, cloud profiles, Redis, app-store fees and AI question generation. No subscription is needed for local prompts.
+What can interrupt online games
+The Render plan reviewed during planning allowed 750 free instance hours per workspace each month. Inactive services could sleep after 15 minutes and take roughly a minute to wake. Quota limits or restarts can interrupt access. Recheck the terms before deployment.
+Show a waking-up message and a retry option. In-memory rooms disappear on a server restart. Rejoining works only while the room survives. Do not promise permanent saves for online matches.
+Install and verify offline access
+Open the hosted HTTPS address while online. Use Install App or Add to Home Screen where supported. Wait for an Offline Ready indicator after the app verifies its cached files. Close it, enable airplane mode, reopen and complete a turn. Repeat after each major update.
+A guest opening the laptop’s ordinary HTTP address can play from the laptop. Use the HTTPS site for offline installation. Browser storage can be cleared or evicted. Offer local save export and import as a later safeguard.

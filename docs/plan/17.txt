@@ -1,0 +1,14 @@
+17  Extreme card game reference
+No Mercy reference for 2 to 6 players
+The 168-card edition starts with seven cards each. Skip opening actions until a number appears. Match by colour, number or symbol, or play a Wild. Without a match, draw until playable and play that card. The last-card announcement and two-card catch penalty still apply.
+The deck breakdown discussed uses two copies of 0 through 9 per colour. Each colour also has three each of Skip, Reverse, Draw Two and Discard All, plus two each of Draw Four and Skip Everyone. Wilds include eight Reverse Draw Four, eight Colour Roulette, four Draw Six and four Draw Ten.
+Penalties and hand changes
+Stack a draw card equal to or higher than the last draw value. After +2, +4 and +6, the next player faces 12 cards and may respond with +6 or +10. Taking the accumulated penalty costs the turn.
+At 25 or more cards, eliminate the player immediately. Set their hand aside until a reshuffle. Skip eliminated seats thereafter.
+A 7 swaps remaining hands with a chosen opponent. A 0 passes all hands simultaneously in the current direction.
+Skip Everyone gives the same player another turn. Discard All removes that colour from the hand. Place extra discards underneath without triggering their effects.
+Wild Reverse Draw Four changes direction first. With two players the penalty returns to the person who played it, who may stack.
+For Colour Roulette the target picks a colour, reveals until a non-Wild of that colour appears, takes all revealed cards and misses the turn.
+Results and edge cases
+An empty hand or being the sole survivor wins. For a last 0 or 7, the proposed digital ruling checks victory before exchanging hands. Test this explicitly.
+Optional scoring awards face value, 20 per coloured action and 50 per Wild from surviving opponents, plus 250 per knockout. Exclude eliminated hands. Play to 1,000.

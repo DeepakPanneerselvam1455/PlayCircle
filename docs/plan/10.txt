@@ -1,0 +1,11 @@
+10  Room lifecycle and recovery
+Who controls the room
+Give each guest a local random ID and editable display name. Only the server assigns a seat. A nickname, room code or device ID alone grants no control. Generate six unambiguous random characters with a secure random source and retry collisions. Lock entry on start. Host approval defaults on. Never include the optional PIN or private seat token in a share link.
+For online play use HTTPS and secure sockets. Local HTTP traffic can be observed or changed by others on the network. Display a warning before trusted private LAN play. Avoid sensitive prompts on shared networks. A PIN does not encrypt traffic. Serve only game assets and endpoints, and stop the LAN service after play.
+Suggested timers
+After 30 seconds without the host, promote the longest-connected eligible human. The former host returns as a player. If nobody qualifies, wait for a player to return.
+Reserve a disconnected seat for 120 seconds. For a casual turn, pause the affected decision until the player returns or the grace period ends. Active chess clocks keep running.
+If the seat expires, use a bot only if agreed before play and supported by the game. Otherwise end the casual match without ranking. Never invent a personal response or a chess move.
+Remove empty lobbies after 30 minutes, fully disconnected matches after 120 seconds and results after 15 idle minutes. Warn connected casual rooms after 25 minutes without activity and close at 30 unless someone confirms. Exempt running chess clocks.
+Make errors actionable
+ROOM_FULL offers another room. APPROVAL_PENDING shows Cancel. VERSION_MISMATCH offers an update before entry. STALE_STATE fetches the latest view. SEAT_ACTIVE asks before replacing a session. ROOM_GONE explains that the server lost or expired the room and offers a new lobby. Never silently rebuild a private online match from one guest’s copy.

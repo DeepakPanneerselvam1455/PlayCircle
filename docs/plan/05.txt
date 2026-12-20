@@ -1,0 +1,19 @@
+05  Screens and accessibility
+Home and setup
+Show the guest avatar, editable nickname and connection status. Prioritize Resume when a valid save exists. Otherwise show Create Room, Join Room, Play Offline and Wi-Fi Play. Keep the game picker, rules and settings reachable without signing in.
+On Create Room, choose the game, seat count, rule preset, optional PIN and host approval. Show defaults before confirmation. On Join, accept a pasted code or link. Explain whether the guest is joining the internet service or the laptop.
+Lobby wireframe
+PRIVATE ROOM       Snakes and Ladders      Online
+Code   X7KM92      Copy   Share   Show QR
+Deepak             Host        Ready
+Rahul                          Ready
+Priya                          Waiting
+Seat 4                         Open
+Exact finish on    Extra turn on 6
+Approve joiners    Lock room    Edit rules
+Start game         Waiting for Priya
+Play and results
+Show the current player in text and colour, the latest action, board, legal controls and a persistent connection indicator. Disable Roll until the server settles a pending move. Resume interrupted animations at the confirmed position. A lost connection keeps the board visible with Rejoin and status text.
+On completion show placements, elapsed time, Rematch and Leave. A rematch asks everyone to ready up again. Explain if results are stored on this device.
+Visual and interaction defaults
+Use navy #0B1020, surface #151D33, violet #8B5CF6 and light text #F8FAFC. Verify contrast for each combination. Use shapes and names alongside colours, visible keyboard focus, readable turn announcements and touch targets around 44 CSS pixels. At 320 px stack controls below the board. Offer reduced motion, light mode and independent music, effects and vibration controls.

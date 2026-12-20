@@ -1,0 +1,13 @@
+25  Review register 01 to 08
+Each entry gives the implementation decision and its acceptance check. Start means work begins with the foundation and is tested when the feature lands. Release means required evaluation before V1.0. Later means optional. All checks are pending implementation.
+Reliability and access
+R01 • Release • Online persistence. Accept disclosed match loss in V0.3. Restart the server and confirm ROOM_GONE. If free persistence is enabled later, repeat and verify the same revision and seats.
+R02 • Start • Hosting dependency. Configure service origins outside game code. Shut down the cloud service and finish both an installed local match and a laptop-hosted match.
+R03 • Start • Host disconnection. Disconnect the owner for 31 seconds. Verify one new owner and no automatic takeover by the returning player.
+R04 • Start • LAN privacy. Show the unencrypted-network warning before joining and verify QR links omit secrets.
+R05 • Start • Room entry. Generate codes securely and apply throttling, optional PIN, host approval and locking. Try expired, incorrect and locked codes. None may return a seat.
+R06 • Start • Version mismatch. Connect an old cached client with an unsupported protocol. Require an update without modifying room state.
+R07 • Start • Mobile suspension. Background a phone during a timed turn. Return and compare the board and clock with the authoritative host.
+R08 • Start • Asset rights. Maintain an inventory of author, source, version, licence, required notices and redistribution conditions. Hold any unverified asset out of the build. Verify the packaged notices before release.
+How to track completion
+For each ID, record owner, build identifier, test environment, expected result, observed result and evidence. A design decision alone does not count as a passed test.

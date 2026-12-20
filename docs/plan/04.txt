@@ -1,0 +1,15 @@
+04  Release plan and ownership
+The solo developer owns implementation, tests and release decisions. Friends can volunteer for real-device sessions. Record the build, device, result and unresolved issues for each milestone. The following estimates assume substantial daily development time.
+First playable release
+V0.1 • 9–13 days. Sketch Home, Lobby and Play. Build guest identity, workspace and offline shell. Exit when a guest can close the installed site and reopen it in airplane mode.
+V0.2 • 7–10 days. Use that shell to join online and LAN rooms. Test approval, locking, QR entry, duplicate tabs, reconnect and host transfer with separate browser sessions.
+V0.3 • 5–7 days. Connect Snakes and Ladders to all three modes. Exit when four friends finish and rematch in each mode, including a disconnected player returning. Cumulative estimate is 21–30 working days.
+Complete the game library
+V0.4 • 4–6 days. Deliver 240 reviewed prompts. Verify private exclusions, voluntary skips and no repeats within a pack.
+V0.5 • 7–10 days. Test all four Ludo routes and captures before enabling variants.
+V0.6 and V0.7 • 7–10 days each. Complete original classic then extreme card play. Prove hidden-hand isolation before adding penalties and elimination.
+V0.8 • 7–10 days. Test chess move history, claims, promotion and clocks after reconnect.
+V0.9 • 12–18 days. Add bots and run the wider device, load and recovery tests. Security checks and automated tests begin in V0.1.
+V1.0 • 3–5 days. Rehearse rollback, verify free usage and publish setup notes alongside a tested web build.
+Allowance for uncertainty
+The base estimate is 68–99 working days. With 15% contingency and rounding each endpoint up, budget 25–35 days for V0.3 and 79–114 through V1.0. These replace the earlier 42–68 day estimate. Reassess after the first device trials.

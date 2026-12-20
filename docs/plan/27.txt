@@ -1,0 +1,12 @@
+27  Review register 19 to 25
+Product and delivery
+R19 • Start • Interface design. Review Home, Lobby, Game and Results at 320 px and desktop width. Complete a turn with keyboard alone and with colour cues removed.
+R20 • Start • Guest identity. Edit a nickname and avatar, then reopen offline. Verify the local ID persists and another guest using the same name cannot reclaim that seat.
+R21 • Release • Notifications. Provide turn sound, mute, visual alerts and optional vibration. Test silent mode and browsers without vibration support. Background notifications are outside scope.
+R22 • Later • Tamil. Keep text in translation files. Start with English and prepare Telugu and Hindi. Add Tamil if players need it. Check long labels, missing-key fallback and offline fonts for each enabled language.
+R23 • Release • Local history. Finish and refresh a match. Verify one result, correct statistics and successful deletion. Exclude sensitive responses.
+R24 • Start • Automated checks. Run lint, type checks, unit tests and build on changes using GitHub Actions within included usage. Verify a failing rule test blocks release. Keep equivalent local commands when free usage is exhausted.
+R25 • Start • Ownership and milestones. The developer records dependencies, completion evidence and outstanding risks per version. Do not mark V0.3 complete until friends finish in all three modes.
+Priority summary
+Of the first 25 items, 18 begin with the foundation. Six require evaluation before the complete release. Tamil is the deferred item in this group. Optional free cloud recovery remains conditional even after its evaluation.
+The review’s 86 out of 100 was an opinion about the original plan. Use the checks above to evaluate the application when it exists.

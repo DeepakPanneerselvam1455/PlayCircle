@@ -1,0 +1,11 @@
+21  Game decisions for interruptions
+These proposed house rules resolve gaps in the references. Display the selected preset before players ready up. Each example should become an automated test.
+Cards
+Resolve a command once, pause for required choices, settle penalties and elimination, check results and then advance. A final 0 or 7 uses the empty-hand ruling first. A final classic penalty must settle any challenge before victory becomes final.
+If an ordinary draw is impossible after recycling, pass. For a penalty, take all available cards and end the turn. If every active seat passes without a playable card or any draw, declare a drawn round. Stop roulette if the pack runs out.
+Accept only the first valid catch in server order. A classic challenge expires as accepted after a proposed 15 seconds of connected decision time. Pause this timer during the casual reconnect window.
+A confirmed hand swap completes atomically even if someone disconnects. Remove an extreme player on reaching 25, stop further draws for that seat and check remaining seats. Bots see the same filtered view as humans.
+Board games
+Require a legal Ludo move if one exists. Simultaneous capture and a six grant only one extra roll. Finishers rank in server turn order. In the later team variant a finished partner can use turns to move the teammate’s remaining tokens. Disable unsupported combinations in the lobby.
+For Snakes and Ladders, store the roll, landing square and final square together. Refresh mid-slide must recover the final square without another roll. Example from 97 with 2 goes to 99 and then 11.
+For timed chess, use receipt time on the server and no client-side latency credit in the casual preset. A move arriving after expiry loses on time subject to the mating exception. Promotion is part of the move and the clock continues during the choice. Preserve move history, castling rights, en passant state, move counters and remaining times on restore. A board image alone cannot restore claims.

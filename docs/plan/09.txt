@@ -1,0 +1,13 @@
+09  Multiplayer and saved games
+From a tap to a confirmed move
+1. The client sends game:action with actionId, matchId, roomId, expectedVersion, type and payload. The session identifies the seat.
+2. The host validates membership, turn, match version and action. It generates random outcomes and enforces deadlines. Reject stale or illegal moves without changing the game.
+3. Apply one action, advance the version and acknowledge the action ID. A retry of the same ID receives its previous result. Never roll twice on a retry.
+4. Send game:state separately to each seat. A card player sees their own hand, opponents’ counts and the public pile. Animate the confirmed result.
+5. After a missed update, request a fresh permitted view. Restore a seat using a private reconnect token. A shared room code alone cannot reclaim it.
+Room lifecycle
+Use room:create, room:join, room:settings, player:ready, game:start, game:action, game:state, game:finish and game:rematch. Move from lobby to playing to results. Create a new match ID for a rematch.
+Suggested defaults are a 30-minute empty-room expiry and a 120-second reconnect window. Disable spectators initially. On disconnect, show a countdown and reserve the seat. After expiry offer an agreed bot replacement or end the casual match. Timed chess clocks continue under its preset.
+Storage and privacy
+Save local game ID, rules version, players, turn, state and timestamp together after each accepted action. Keep online hands, tokens, private messages and personal answers out of logs and public caches. Rate-limit room guesses and validate names and chat. Never place server secrets in browser code.
+Cache versioned static files. Exclude live room traffic. Offer updates between matches and preserve the previous save if migration fails. Future cloud profiles would need access controls and a separate decision about retention.

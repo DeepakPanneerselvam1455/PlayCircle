@@ -1,0 +1,19 @@
+06  Browser journeys and inclusion
+First visit and return
+Use the same web build in all modes. Give PlayCircle an original circular mark, maskable icons and readable labels. On first visit ask for a nickname, let the player choose an avatar and save locally. Skip account creation. Show the install option only where supported. The offline status reflects actual cache checks.
+HOME                              JOIN ROOM
+Deepak     Settings               Code   [______]
+Resume local game                 PIN    [optional]
+Create room   Join room           Join   Cancel
+Play offline  Wi-Fi play          Waiting for approval
+Choose a game   Rules             Switch to offline play
+MATCH                             RESULTS
+Priya to roll   Connected         Priya wins
+Square 97       Need 3            Round time   12m
+Board or text view                Standings    View
+Roll   Sound   Leave              Rematch   Back to lobby
+In V0.1 show unavailable actions as previews with a clear explanation. In V0.3 only Snakes and Ladders is playable. Do not send users to an unfinished room or show fabricated activity.
+Accessibility acceptance target
+Aim for WCAG 2.2 AA on complete user journeys. Record manual checks alongside automated results. Test keyboard-only join, a full turn and leave. Return focus to the triggering control after dialogs. Keep focus visible and unobscured. Give every drag action a tap or button alternative.
+Provide a text list of positions and legal moves. Announce confirmed turns and errors once to screen readers. Keep opponents’ hidden information out of the accessibility tree. At increased text size, verify that instructions and controls remain reachable. Provide a quieter animation option and respect device preferences.
+Check contrast, labels, error recovery, target sizes and orientation on each theme. Document unresolved failures and affected devices. Passing a scan alone cannot establish conformance.

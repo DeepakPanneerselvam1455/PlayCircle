@@ -1,0 +1,13 @@
+33  Laptop hosting checklist
+What the host receives
+The player interface stays entirely in the browser. The laptop needs a local web server for separate-device play without internet. The proposed downloadable host folder contains the built web files, server code, locked runtime requirements, notices and an operating guide. It is a future deliverable.
+Offer a Windows start and stop script first. Add macOS and Linux launchers only after testing. State the supported Node.js version for each build and check it at startup. Prepare all required files while connected. Guests never need Node.js, pnpm or a command line.
+Rehearsal for a first time host
+1. Download and extract the trusted release folder before travelling. Start the host once and verify that it reports all prerequisites ready.
+2. Connect the laptop and phones to the same private network. Disconnect internet for the test. Choose the local network interface. Allow only the needed private-network access.
+3. Start PlayCircle. Open the local page, choose a game and create a room. The status page shows the working network address, QR code, connected count and Stop control.
+4. Join on two phones. Try the QR code on one and the printed address on the other. Confirm the guests see the same roll. Keep the laptop awake.
+5. Finish the game, warn any remaining players and stop the server. Check that the address no longer accepts connections.
+If it fails
+A localhost address works only on the host. Recreate the QR code after changing networks. If the laptop is reachable but guests cannot connect, check the port, private-network permissions and client isolation. Do not disable the firewall or expose the server to the public internet.
+If the hotspot isolates clients, switch to a trusted router or share one device. Without a laptop or another supported host, use same-device play offline or an internet room when available.

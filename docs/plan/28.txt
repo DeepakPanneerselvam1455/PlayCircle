@@ -1,0 +1,11 @@
+28  Review register 26 to 31
+The second review adds 15 decisions to the first 25. Each entry names the earliest milestone for its implementation or design. All verification remains pending. High priority means a failed check blocks the affected feature.
+Session and state integrity
+R26 • High • V0.2. Rotate reconnect credentials on accepted takeover. Test an old token after rotation, kick, grace expiry and room closure. None can control a seat.
+R27 • High • V0.2. Document that V0.3 through V1.0 assume volatile rooms unless a separate free recovery feature passes tests. Restart during a match. Expect an honest loss notice and a fresh room option. Test local saves independently.
+R28 • High • V0.2. Bound retry memory with 64 acknowledgements per seat and a committed sequence counter. Submit 65 valid actions across turns, then replay the first. Require a sync response and no extra move.
+R29 • High • V0.2 onward. Keep event schemas, acknowledgements, errors and permissions in the protocol package. For each event test a valid request, malformed payload, wrong role and stale version wherever relevant.
+R30 • High • V0.2 onward. Send otherwise valid actions one millisecond before, exactly at and one millisecond after expiry. Verify one outcome per trial and no conflicting terminal results.
+R31 • High • V0.3. Stop admissions for a planned deployment, let matches finish and test an old cached client against the new service. Confirm that a mismatched client cannot mutate a match.
+Evidence for each review item
+Track ID, milestone, owner, test name, build ID, expected and observed behaviour, device, status and outstanding work. Start with Planned. Use Verified only after the test evidence exists. A failed check must retain its original ID when carried forward.

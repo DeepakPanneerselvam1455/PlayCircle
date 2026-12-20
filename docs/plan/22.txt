@@ -1,0 +1,13 @@
+22  Consent and computer opponents
+Truth or Dare preferences
+Collect each player’s maximum level and excluded topics privately. Select only from the intersection of allowed sets. For example, if three players choose Very Hard and one chooses Medium, group prompts stop at Medium. Never reveal whose preference limited the group.
+Ask for agreement before sensitive packs. Require adult eligibility and individual opt-in for adult content. Disable competitive points for sensitive categories. If nobody agrees on a prompt, offer a lighter pack or end the round. A player can leave or skip freely. Cancel the leaving player’s unresolved prompt and recompute preferences before the next draw.
+On a shared phone, use a pass screen for each preference entry and explain the device owner can access local data. Keep comfort selections session-only. Support reporting a prompt by ID and hiding it locally. Review custom text before adding it to a group pack, enforce length limits and display as text only. Do not upload answers, recordings or private question content.
+Bot strategies
+Snakes and Ladders has no strategic move choice. Automate the same fair roll as a human with optional shorter animation.
+Easy Ludo chooses a legal move randomly. Medium prioritizes finishes and captures. Hard compares legal moves for progress, safety and recapture risk using the public board.
+Easy cards choose a legal play randomly. Medium considers colour counts. Hard also considers public hand sizes and visible penalties. Never inspect another hand or future draw order.
+For chess, limit worker threads and thinking time. Provide a low-power option and stop the worker when leaving. Make the computer option available offline only after its files are cached and licence obligations reviewed.
+Truth or Dare has no bot participants. A random selector can choose players and prompts without generating answers.
+Privacy test
+Give two hidden hands different contents while holding the observed view constant. With the same bot seed and legal choices, the decision must be unchanged. Inspect the actual message received by each client for private fields.

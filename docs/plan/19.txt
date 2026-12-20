@@ -1,0 +1,15 @@
+19  Ludo
+Proposed four token preset
+Use the familiar 2 to 4 player board with a 52-square outer circuit, starts 13 spaces apart and a private home route for each colour. Mark four starts and four stars as safe. Draw the board from the same coordinate list the rules use.
+This is a configurable mobile-style preset. Blockades, home bonuses and capture requirements vary across regional and app editions.
+Turn sequence
+1. Start with four tokens in each yard. Randomly select the first player and continue clockwise. Roll one six-sided die.
+2. A 6 can release a token onto its start or move an active token six spaces. Apply the full roll to one token. Never split it or move backwards.
+3. Highlight legal tokens. If none can move, skip movement. A 6 still earns another roll unless it is the third consecutive 6.
+4. Cancel only the third consecutive 6 and end the turn. Preserve the previous two moves. Reset the streak on a non-six or change of player.
+5. On an exact landing outside a safe square, return exposed opposing tokens to their yards. Passing over a token does nothing. A captured token needs another 6 to leave.
+6. A 6, capture or arrival at final home grants one extra roll at most per move. Check victory first.
+Home and optional variants
+After the outer route, enter only your colour’s home path. Finish each token by exact count. If a roll is too high for one token, another legal token must move. The first to finish all four wins. Remaining players may continue for rankings.
+Default blockades off. Allow shared safe squares and capture all exposed opposing tokens on an ordinary landing. If enabled, two friendly tokens block opposing passage and landing on an ordinary square until separated.
+Proposed variants include Quick with one finished token, Team with opposite partners finishing eight, Fast with one token out, and Capture Required before entering home. Show the selected variant in the lobby.

@@ -1,0 +1,13 @@
+26  Review register 09 to 18
+Capacity and correctness
+R09 • Release • Capacity. Use a controlled local test with 5 rooms and 20 total players first, then 20 rooms and 100 players using compatible game sizes. Record delays and errors. Set an admission cap from measured results.
+R10 • Start • WebSocket limits. Send oversized and malformed events. Verify rejection before game processing and a healthy connection for other seats.
+R11 • Start • Multiple tabs. Open the same seat twice. After confirmed transfer verify that only the newest authorized connection can move.
+R12 • Start • Fair play. Submit an out-of-turn move and a player-supplied die value. Both must fail. Generate shuffles and rolls on the authoritative host.
+R13 • Start • Save integrity. Corrupt the newest local save and restore the previous valid revision. If both fail, preserve them and offer a new game.
+R14 • Start • Room expiry. Advance a test clock through empty lobby, abandoned match and results timeouts. Verify room records and timers are removed.
+Quality and operations
+R15 • Release • Bot behaviour. Check each strategy against fixed positions and test hidden-hand isolation. A bot cannot act on an illegal move.
+R16 • Release • Monitoring. Use Pino for structured error codes and timings. Check the health endpoint during failure and verify that logs contain no tokens, private hands or personal answers.
+R17 • Start • Browser coverage. Run the device matrix for every milestone that changes connection or storage behaviour. Document unsupported features and fallback behaviour.
+R18 • Start • Performance. Record warm and cold runs separately. Compare startup, latency, reconnection, rendering and memory to the test plan. Record a baseline before setting memory limits.

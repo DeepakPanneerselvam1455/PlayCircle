@@ -1,0 +1,17 @@
+24  Error and recovery catalogue
+Use these stable codes for the first release. Display plain-language guidance. Only retry transient events automatically. Keep the same request identity when retrying an uncertain result.
+Entry and session
+INVALID_INPUT or TOO_LARGE. Correct the highlighted value or shorten the message. No room state changes.
+JOIN_DENIED or ROOM_LOCKED. Check the code and PIN privately or request access. Avoid disclosing membership to a stranger.
+ROOM_FULL or CAPACITY. Offer another room or local play. RATE_LIMITED shows the supplied retry delay.
+APPROVAL_PENDING. Wait or cancel. FORBIDDEN means the action needs another role or seat. SEAT_ACTIVE asks for confirmed takeover.
+SESSION_EXPIRED. Remove the old credential and return to the lobby. ROOM_GONE explains expiry or restart. Offer a new room.
+VERSION_MISMATCH. Finish supported matches first, then refresh the app. MAINTENANCE shows the closure notice and offline options.
+Match and storage
+NOT_READY. Identify missing ready seats to lobby members. WRONG_TURN or ILLEGAL_ACTION restores the current controls.
+STALE_STATE or SYNC_REQUIRED. Fetch the current view before accepting more input. ACTION_CONFLICT rejects reused sequence numbers with changed payloads.
+DEADLINE_PASSED or MATCH_FINISHED. Show the authoritative result or current turn. Do not resubmit the move.
+DISCONNECTED. Keep the last view read-only and show Rejoin with time remaining. SERVER_BUSY allows a bounded retry with backoff.
+SAVE_FAILED or STORAGE_FULL. Keep the last committed snapshot and show the unsaved warning. SAVE_INVALID offers the previous valid revision.
+OFFLINE_INCOMPLETE. Show the missing content and offer a download when connected. LAN_UNREACHABLE shows interface and network checks.
+For an unexpected failure, show a reference ID and safe return path. Log only event type, code, timing and a non-sensitive correlation ID. Verify each error in an integration test before enabling its feature.

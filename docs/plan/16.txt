@@ -1,0 +1,12 @@
+16  Card game references
+The requested references are UNO Classic and Show ’Em No Mercy. The notes on these two pages summarize the published editions discussed. For PlayCircle, use original names and visuals. Document any changes to these references in the lobby before players start.
+Classic reference for 2 to 10 players
+The traditional 108-card pack uses four colours. Each has one zero, two of every number from 1 to 9 and two each of Skip, Reverse and Draw Two. Add four Wild and four Wild Draw Four cards. Deal seven each. Reveal a discard and start clockwise to the dealer’s left.
+A number opens normally. Opening Skip skips the first player. Draw Two makes them draw and miss the turn. Reverse starts with the dealer in reverse order. For Wild the first player chooses a colour. Return an opening Wild Draw Four, shuffle and reveal again.
+Turns and challenges
+Play one card matching active colour, number or symbol, or an eligible Wild. A player may draw one voluntarily. After drawing, only that new card may be played on this turn. Keep the top discard when reshuffling the rest.
+Skip removes the next turn. Reverse changes direction and acts as Skip with two players. Draw Two costs the next player two cards and a turn. Wild changes colour. Wild Draw Four also makes the next player draw four and miss a turn unless successfully challenged.
+Wild Draw Four is legal only without a card of the previous active colour. On challenge, check the hand at play time. An illegal play makes the offender draw four instead. A failed challenger takes six and misses the turn.
+Ending a round
+Announce the last card when one remains. A successful catch before the next turn costs two cards. Emptying a hand wins. Resolve closing draws for scoring. Award face values, 20 per coloured action and 50 per Wild in opponents’ hands. Optional match target is 500.
+Keep stacking, jump-in, multiple discards, forced repeated draws and hand swaps off in the classic preset. Clearly label these as custom options.

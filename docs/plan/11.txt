@@ -1,0 +1,16 @@
+11  Event contract and data model
+Connection and message handling
+At join send protocolVersion, buildId, roomCode and guest display name. Check protocol compatibility and approval before issuing a seat. Pin rulesVersion to the match. If an authorized player confirms a new tab, revoke the previous controlling connection immediately.
+For game:action require actionId, matchId, roomId, expectedVersion, type and the validated payload. Example request for a dice roll follows.
+{
+  "actionId": "a-104", "roomId": "r-24",
+  "matchId": "m-9", "expectedVersion": 12,
+  "actionSeq": 4, "type": "ROLL_DICE", "payload": {}
+}
+For the active match, check the seat and previously processed action IDs before checking expectedVersion. Serialize changes per room. Return the original acknowledgement on a cached retry. A success returns actionId and the committed version. A rejection returns a code and current version. Send filtered state separately. On resume fetch server time, turn deadline and current view.
+Proposed starting limits are 16 KiB per inbound event, five failed joins per minute per connection and a separate address limit adjusted for shared networks. Validate each event and reject unknown fields. Test legitimate simultaneous joins from a hotspot.
+Local records and retention
+profiles keyed by guestId hold name, avatar, language and sound preferences. Provide a clear local data action.
+saves keyed by matchId hold schemaVersion, rulesVersion, revision, timestamp, current and previous valid state. Rotate snapshots in one transaction. Validate before restore and fall back with a visible warning.
+results keyed by matchId hold game, duration and placement. promptHistory stores shown IDs by local pack, never personal answers. Make both clearable.
+Online V0.3 keeps state in memory. Optional later recovery must persist the revision, clocks, private state, seat verification data and processed actions together. Restrict reads to the server, expire records with rooms and test restoration after restart before promising it.

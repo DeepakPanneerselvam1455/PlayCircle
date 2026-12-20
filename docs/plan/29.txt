@@ -1,0 +1,14 @@
+29  Review register 32 to 40
+Storage and client behaviour
+R32 • Medium • V0.1. Create typed IndexedDB stores and indexes. Load a previous schema fixture, migrate it and verify the same player, save and result records.
+R33 • High • V0.1. Simulate insufficient storage on commit. Verify the earlier revision survives and no success notification appears.
+R34 • High • V0.3. Separate production randomness from deterministic tests. Confirm players cannot choose a roll, deck order or future outcome.
+R35 • Medium • V0.3. Interrupt a slide and reconnect during another player’s move. Check the final square, turn and absence of a duplicate animation or move.
+Release quality
+R36 • High • V0.1. Commit the lockfile and run clean installs, vulnerability and licence checks. Reject an unexplained lockfile change or an unapproved redistribution licence.
+R37 • High • V0.2. Test delayed and lost acknowledgements, offline intervals, repeated reconnects and stale controllers. Require convergence to the same public version with private views preserved.
+R38 • Medium • V0.1 onward. Use WCAG 2.2 AA as the target. Record keyboard, screen reader, contrast, text zoom and non-colour checks on the main journeys.
+R39 • Medium • V0.3 to V1.0. Package the prebuilt laptop server with plain-language start and stop instructions. Ask a friend to host offline without a developer terminal.
+R40 • Medium • Throughout. For each error code test its message, permitted recovery and effect on state. No automatic retry may create a second action.
+Totals
+The second register contains 10 high and 5 medium items. The first register uses delivery stages instead of severity. Together they cover 40 recommendations. No additional paid service or native player app is required by these decisions.

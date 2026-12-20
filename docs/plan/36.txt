@@ -1,0 +1,24 @@
+36  Later features and references
+Backlog after the first release
+Keep local statistics, achievements, avatar selection and rematches ahead of cloud accounts. Add English first and prepare translations for Telugu and Hindi. Other ideas include friend groups, emoji reactions, optional chat and a party series with several games in one room.
+For party play, suggested four-player points are 100, 75, 50 and 25 by finishing place. Keep sensitive prompts out of competitive scoring. Consider voice, cloud history and permanent groups only after reviewing cost and privacy.
+Native clients and phone-only server hosting remain outside this PWA project.
+Published rules and precedents
+Classic UNO instructions from Mattel
+https://service.mattel.com/instruction_sheets/B0001-Eng.pdf
+Show ’Em No Mercy instructions from Mattel
+https://service.mattel.com/instruction_sheets/HVW18-Eng.pdf
+Supplementary deck counts
+https://unoreverse.com/rules/no-mercy
+Ludo King tutorial and Hasbro board game reference
+https://www.youtube.com/watch?v=svrTIeHwQ5c
+https://instructions.hasbro.com/en-us/instruction/chutes-and-ladders-board-game-instructions
+FIDE Laws of Chess
+https://handbook.fide.com/chapter/e012023
+Technical references
+Hosting limits and browser security requirements
+https://render.com/docs/free
+https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts
+Multiplayer delivery behaviour and chess move validation
+https://socket.io/docs/v4/delivery-guarantees/
+https://github.com/jhlywa/chess.js

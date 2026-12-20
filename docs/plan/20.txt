@@ -1,0 +1,11 @@
+20  Snakes and Ladders and Chess
+Snakes and Ladders
+Use a 10 by 10 board with alternating row directions and 2 to 4 players. Start off-board at 0. Roll one die and move forward. Only landing exactly on a ladder base or snake head triggers movement. Multiple players may share a square.
+Reach 100 exactly. Overshooting leaves the token in place. Recommended options give an extra roll on 6, allow entry with any roll and disable captures, chained jumps and bounce-back. These options vary across editions.
+Suggested ladder routes run from 3 to 22, 8 to 30, 15 to 44, 21 to 39, 28 to 65, 37 to 59, 46 to 68, 55 to 76, 69 to 90 and 82 to 97.
+Suggested snakes run from 17 to 6, 34 to 12, 48 to 26, 53 to 33, 62 to 19, 71 to 51, 79 to 42, 88 to 64, 95 to 73 and 99 to 11.
+Standard Chess
+White starts on an 8 by 8 board with a light right corner. Back ranks use rook, knight, bishop, queen, king, bishop, knight, rook from file a to h. Pawns occupy ranks 2 and 7. Alternate legal moves without leaving your king in check.
+Rooks move straight, bishops diagonally and queens both ways. Knights jump in an L. Kings step one safe square. Pawns advance one, or two from their start if clear, and capture diagonally. Promote to queen, rook, bishop or knight. En passant is available only immediately after a qualifying two-square advance.
+Castle only with unmoved king and rook, a clear route and no attack on the king’s start, transit or destination. Checkmate wins. Stalemate and dead positions draw. Support resignation, agreed draws and timeout, including a draw if the opponent cannot possibly mate.
+Distinguish claims after threefold repetition or 50 moves each without a pawn move or capture from automatic fivefold and 75-move draws. Checkmate takes priority on the last move. Offer untimed, 1+0, 3+2, 5+0, 10+5 and 15+10. The second number adds seconds per completed move.

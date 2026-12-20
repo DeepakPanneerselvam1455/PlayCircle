@@ -1,0 +1,9 @@
+.pc-die-stage{perspective:520px;perspective-origin:50% 50%;width:66px;height:66px}
+.pc-die{position:relative;width:66px;height:66px;transform-style:preserve-3d}
+.pc-die img{position:absolute;inset:0;width:100%;height:100%;background:#fff9e9;border-radius:7px;backface-visibility:hidden}
+.pc-die img:nth-child(1){transform:translateZ(33px)}
+.pc-die img:nth-child(2){transform:rotateY(90deg) translateZ(33px)}
+.pc-die img:nth-child(3){transform:rotateX(90deg) translateZ(33px)}
+.pc-die img:nth-child(4){transform:rotateX(-90deg) translateZ(33px)}
+.pc-die img:nth-child(5){transform:rotateY(-90deg) translateZ(33px)}
+.pc-die img:nth-child(6){transform:rotateY(180deg) translateZ(33px)}

@@ -1,0 +1,208 @@
+@import 'tailwindcss';
+@import './styles/die.css';
+
+:root,
+[data-theme='dark'] {
+  --pc-bg: #0b1020;
+  --pc-surface: #151d33;
+  --pc-surface-elevated: #1e2946;
+  --pc-border: #2e3c61;
+  --pc-accent: #8b5cf6;
+  --pc-accent-bg: #7c3aed;
+  --pc-accent-hover: #6d28d9;
+  --pc-accent-text: #ffffff;
+  --pc-accent-soft: rgba(139, 92, 246, 0.18);
+  --pc-text: #f8fafc;
+  --pc-text-muted: #cbd5e1;
+  --pc-focus: #c4b5fd;
+  --pc-success: #34d399;
+  --pc-success-bg: rgba(16, 185, 129, 0.16);
+  --pc-warning: #fbbf24;
+  --pc-warning-bg: rgba(245, 158, 11, 0.16);
+  --pc-danger: #fda4af;
+  --pc-danger-bg: rgba(225, 29, 72, 0.22);
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --pc-bg: #f1f5f9;
+  --pc-surface: #ffffff;
+  --pc-surface-elevated: #e2e8f0;
+  --pc-border: #94a3b8;
+  --pc-accent: #6d28d9;
+  --pc-accent-bg: #6d28d9;
+  --pc-accent-hover: #5b21b6;
+  --pc-accent-text: #ffffff;
+  --pc-accent-soft: rgba(109, 40, 217, 0.12);
+  --pc-text: #0f172a;
+  --pc-text-muted: #334155;
+  --pc-focus: #4c1d95;
+  --pc-success: #047857;
+  --pc-success-bg: rgba(4, 120, 87, 0.12);
+  --pc-warning: #92400e;
+  --pc-warning-bg: rgba(180, 83, 9, 0.14);
+  --pc-danger: #9f1239;
+  --pc-danger-bg: rgba(190, 18, 60, 0.12);
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--pc-bg);
+  color: var(--pc-text);
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Visible, unobscured keyboard focus */
+:focus-visible {
+  outline: 3px solid var(--pc-focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background-color: var(--pc-accent);
+  color: var(--pc-accent-text);
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+.pc-card {
+  background-color: var(--pc-surface);
+  border: 1px solid var(--pc-border);
+  border-radius: 1rem;
+}
+
+.pc-card-elevated {
+  background-color: var(--pc-surface-elevated);
+  border: 1px solid var(--pc-border);
+  border-radius: 0.875rem;
+}
+
+.pc-touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.pc-btn-primary {
+  background-color: var(--pc-accent-bg);
+  color: var(--pc-accent-text);
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0.625rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: background-color 140ms ease;
+}
+
+.pc-btn-primary:hover:not(:disabled) {
+  background-color: var(--pc-accent-hover);
+}
+
+.pc-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.pc-btn-secondary {
+  background-color: var(--pc-surface-elevated);
+  color: var(--pc-text);
+  border: 1px solid var(--pc-border);
+  border-radius: 0.75rem;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0.625rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.pc-btn-secondary:hover:not(:disabled) {
+  border-color: var(--pc-accent);
+}
+
+.pc-input {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 0.75rem;
+  border: 1px solid var(--pc-border);
+  background-color: var(--pc-bg);
+  color: var(--pc-text);
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+}
+
+.pc-input:focus-visible {
+  border-color: var(--pc-accent);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Reduced motion support: respect both OS preference and explicit in-app toggle */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+[data-reduced-motion='true'] *,
+[data-reduced-motion='true'] *::before,
+[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

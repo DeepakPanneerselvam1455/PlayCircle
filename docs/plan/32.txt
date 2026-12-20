@@ -1,0 +1,19 @@
+32  Deployment and rollback
+Proposed developer workflow
+Define the following package scripts in the repository. This is the expected setup for the future application. The documentation package does not contain an executable server.
+pnpm install --frozen-lockfile
+pnpm lint
+pnpm typecheck
+pnpm test
+pnpm build
+pnpm test:e2e
+pnpm start
+pnpm lan
+Run start for the web service or lan for the laptop. Use the same compiled web assets. Keep PORT, allowed origins, room limits, log level and optional storage configuration outside game logic. Keep secrets out of the public build and example files.
+Publish under the spending limit
+1. Verify the selected free service, included bandwidth and build allowance. Decline payment details, upgrades and paid extras. If unavailable, preserve LAN and offline play and mark internet rooms unavailable.
+2. Deploy the tested revision as one service. Serve the compiled site and Socket.IO at the same origin and listen on the assigned port. Verify the health route, HTTPS, direct lobby links and manifest.
+3. Install from the hosted site, verify Offline Ready, then complete a game in airplane mode. Use two independent networks for an online join. Check reconnect, duplicate retries and results.
+4. Record the release tag, schema and protocol versions, third-party notices and test evidence. Check usage after the first session and regularly thereafter.
+If a release fails
+Stop new room creation, notify active players in the app and allow matches to finish where possible. Redeploy the last tested compatible revision. Preserve local saves and avoid destructive schema downgrades. Recheck the health route, cached-client upgrade and room creation. Record the cause and add a regression test.

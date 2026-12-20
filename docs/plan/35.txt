@@ -1,0 +1,18 @@
+35  Implementation handoff
+First milestone checklist
+The first development session should produce a runnable web shell with one reproducible local build. Create the workspace, shared types and feature folders. Add the app manifest, local fonts and icons, route handling and offline status. Leave paid credentials out of configuration.
+Next add an editable guest, accessible Home and Settings, a six-mode picker, two visual themes and a small test save. Mark room screens as previews. Verify one fresh installation and one upgrade on a real phone before relying on desktop emulation.
+V0.1 passes when a guest can open the installed shell in airplane mode, recover the same nickname, navigate without a mouse, change a setting and see an honest warning after a failed save. V0.2 adds real sessions. V0.3 proves one game end to end.
+Living project records
+MASTER-PROJECT-V3.0.md is the baseline for scope, rules and acceptance. Link each implementation task to its section and review ID.
+IMPLEMENTATION-DECISIONS.md records date, question, selected option, alternatives and test consequences. Preserve decisions when defaults change.
+DEVELOPMENT-BACKLOG.md tracks owner, milestone, dependency, status and acceptance test. Include later options without making them blockers.
+DEVELOPMENT-PROGRESS.md records completed work, test evidence, known problems, next task and any change to the estimate.
+Technical reading
+Use these references during implementation alongside the links in the final section. Repeat the provider and dependency checks before releasing.
+Accessibility target
+https://www.w3.org/TR/WCAG22/
+Browser quota failures and eviction
+https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria
+Session management
+https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html

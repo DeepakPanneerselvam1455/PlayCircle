@@ -1,0 +1,12 @@
+13  Room protocol
+Contract conventions
+Use shared Zod schemas for both sides. IDs are opaque strings. Versions and per-seat sequence numbers are non-negative integers. Times are server milliseconds. Every client request carries requestId and protocolVersion. The socket supplies identity. A successful acknowledgement carries requestId, ok=true and data. A failure carries requestId, ok=false, code, retryable and optional currentVersion or retryAfterMs. Never echo secrets or raw server errors.
+The payloads below add to that envelope. Room mutations require roomId and expectedRoomVersion. The server increments roomVersion once per accepted change. Retry a pending request with the same ID. Return current state after a lost acknowledgement.
+Admission and lobby events
+room:create takes nickname, gameId and settings. Return roomId, roomCode, seatId and roomVersion. Reject invalid settings or unavailable capacity.
+room:join takes roomCode, nickname, buildId and optional PIN. Return an approved seat or pendingId. On approval, bind the seat to the waiting session. A pending user sees no private state.
+room:approve takes pendingId and allow as a boolean. room:kick and room:transfer-host take targetSeatId. Only the current owner may act. Return the new roomVersion. Reject missing or ineligible targets.
+room:settings takes a validated preset and options. room:lock takes locked. player:ready takes ready. Return the new roomVersion. Reset readiness after rule changes and disallow edits during play.
+player:reconnect takes roomId, lastSeenVersion and confirmTakeover. Verify the credential and return seatId, controller generation and current view. room:leave takes roomId and returns left=true. Explicit leave revokes the seat credential.
+Lobby state
+Send room:update with roomVersion, phase, public roster, owner, settings and seat capacity. Send approval requests to the owner alone. Only the waiting connection receives its admission result. Use an invitation code solely for joining.

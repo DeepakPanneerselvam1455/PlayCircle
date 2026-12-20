@@ -1,0 +1,43 @@
+{
+  "name": "playcircle",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @playcircle/web dev",
+    "dev:web": "pnpm --filter @playcircle/web dev",
+    "dev:server": "pnpm --filter @playcircle/server dev",
+    "build": "pnpm --filter @playcircle/core build && pnpm --filter @playcircle/protocol build && pnpm --filter @playcircle/storage build && pnpm --filter @playcircle/multiplayer build && pnpm --filter @playcircle/game-snakes-ladders build && pnpm --filter @playcircle/game-truth-or-dare build && pnpm --filter @playcircle/game-ludo build && pnpm --filter @playcircle/game-cards build && pnpm --filter @playcircle/game-chess build && pnpm --filter @playcircle/bots build && pnpm --filter @playcircle/server build && pnpm --filter @playcircle/lan-server build && pnpm --filter @playcircle/web build",
+    "start": "pnpm --filter @playcircle/server start",
+    "lan": "pnpm --filter @playcircle/lan-server start",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,json,css,md}\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "node scripts/run-e2e.mjs",
+    "preview": "pnpm --filter @playcircle/web preview"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@eslint/js": "^9.22.0",
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.13.10",
+    "@vitest/coverage-v8": "^3.2.7",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "fake-indexeddb": "^6.0.0",
+    "globals": "^16.0.0",
+    "jsdom": "^26.0.0",
+    "prettier": "^3.5.3",
+    "socket.io-client": "^4.8.1",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vitest": "^3.0.8"
+  }
+}

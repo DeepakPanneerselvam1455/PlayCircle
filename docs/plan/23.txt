@@ -1,0 +1,12 @@
+23  Fair play and rule choices
+Production and test randomness
+The authority generates all dice, prompt selections and shuffles. Use the server runtime’s secure bounded random integer API. Offline use browser cryptographic random bytes with unbiased range sampling. Perform a Fisher–Yates shuffle over the actual deck. Pass the resolved outcome into the engine once. A replay of a retry consumes no extra randomness.
+Inject fixed rolls and seeded fixtures in tests only. Test endpoints 1 and 6, deck conservation, no repeated prompt before exhaustion and identical outcomes after a retry. Do not reveal the deck, a future random sequence or a test seed to live players.
+Decide the challenge rule before ready up
+The classic reference describes when a colour-changing draw penalty is eligible. PlayCircle proposes two digital rule choices. The rule summary must say which applies.
+Standard casual mode permits a bluff attempt. At play time record privately whether the prior hand included the previous active colour. The next player may accept or challenge. Resolve against that saved fact even if the active colour changes. Report the result without broadcasting the hand.
+Beginner mode rejects an ineligible attempt without changing turn or revision. Never offer a challenge in this preset. In custom rooms the host selects one policy before readiness.
+Test the same ineligible attempt in both presets. It must enter a decision in casual play and be rejected in beginner play. A pending final penalty cannot set a winner before resolution.
+Interrupted motion
+Commit a roll and any jump before rendering. Each animation belongs to one match and revision. On a newer view, tab resume or reduced-motion request, cancel obsolete animations and show the latest confirmed position. Never move a piece twice to finish a visual effect.
+On a 97-to-99 roll followed by the snake to 11, interrupt the slide and reopen. Every seat must display 11 and the same next turn. A new die roll is never requested by an animation callback.

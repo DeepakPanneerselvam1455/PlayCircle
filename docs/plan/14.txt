@@ -1,0 +1,11 @@
+14  Match protocol and timing
+Match events
+game:start takes the lobby version and room ID. Require an eligible host, valid seat count and ready players. Return matchId, rulesVersion and version zero.
+game:action requires actionSeq as in the earlier example. Increment per seat starting at 1. Validate the action type and payload against the selected game. Return accepted actionId, actionSeq and committed version.
+game:sync takes matchId and lastSeenVersion. Return a fresh filtered view, serverNow, deadline or null, and next expected actionSeq. game:rematch requests a fresh lobby from results. Return the new roomVersion. A later start creates a new match ID.
+Push game:state with matchId, version, phase, activeSeatId, allowed actions, permitted view and clock. Push game:finish with matchId, finalVersion, placements and reason. Clients ignore older revisions. Result storage is keyed by matchId.
+Keep retries safe and bounded
+Keep one action in flight per seat. Record the highest committed sequence and the last 64 accepted acknowledgements per seat, including an input fingerprint. Check duplicates before stale version rejection. Return the original acknowledgement for identical cached retries. Reject changed input at the same sequence.
+For evicted sequences at or below the high-water mark return SYNC_REQUIRED. Never execute them again. Reject sequence gaps. Rejections consume no sequence. Delete the ledger when the match expires. A rematch cannot accept a request from the previous match.
+Equal deadlines
+Order commands and expiry checks in the same room queue using server monotonic receipt time. Stamp the command before queueing. For a deadline of 10,000 ms, 9,999 qualifies, while 10,000 and later time out. Process earlier valid receipts first even if work completes late. Ignore obsolete timers by turn ID. Commit only one final result. Apply the chess mating exception on timeout.

@@ -1,0 +1,650 @@
+[
+ {
+  "id": "c-1",
+  "color": "crimson",
+  "symbol": "0",
+  "file": "cards/classic/faces/crimson-0.svg"
+ },
+ {
+  "id": "c-2",
+  "color": "crimson",
+  "symbol": "1",
+  "file": "cards/classic/faces/crimson-1.svg"
+ },
+ {
+  "id": "c-3",
+  "color": "crimson",
+  "symbol": "1",
+  "file": "cards/classic/faces/crimson-1.svg"
+ },
+ {
+  "id": "c-4",
+  "color": "crimson",
+  "symbol": "2",
+  "file": "cards/classic/faces/crimson-2.svg"
+ },
+ {
+  "id": "c-5",
+  "color": "crimson",
+  "symbol": "2",
+  "file": "cards/classic/faces/crimson-2.svg"
+ },
+ {
+  "id": "c-6",
+  "color": "crimson",
+  "symbol": "3",
+  "file": "cards/classic/faces/crimson-3.svg"
+ },
+ {
+  "id": "c-7",
+  "color": "crimson",
+  "symbol": "3",
+  "file": "cards/classic/faces/crimson-3.svg"
+ },
+ {
+  "id": "c-8",
+  "color": "crimson",
+  "symbol": "4",
+  "file": "cards/classic/faces/crimson-4.svg"
+ },
+ {
+  "id": "c-9",
+  "color": "crimson",
+  "symbol": "4",
+  "file": "cards/classic/faces/crimson-4.svg"
+ },
+ {
+  "id": "c-10",
+  "color": "crimson",
+  "symbol": "5",
+  "file": "cards/classic/faces/crimson-5.svg"
+ },
+ {
+  "id": "c-11",
+  "color": "crimson",
+  "symbol": "5",
+  "file": "cards/classic/faces/crimson-5.svg"
+ },
+ {
+  "id": "c-12",
+  "color": "crimson",
+  "symbol": "6",
+  "file": "cards/classic/faces/crimson-6.svg"
+ },
+ {
+  "id": "c-13",
+  "color": "crimson",
+  "symbol": "6",
+  "file": "cards/classic/faces/crimson-6.svg"
+ },
+ {
+  "id": "c-14",
+  "color": "crimson",
+  "symbol": "7",
+  "file": "cards/classic/faces/crimson-7.svg"
+ },
+ {
+  "id": "c-15",
+  "color": "crimson",
+  "symbol": "7",
+  "file": "cards/classic/faces/crimson-7.svg"
+ },
+ {
+  "id": "c-16",
+  "color": "crimson",
+  "symbol": "8",
+  "file": "cards/classic/faces/crimson-8.svg"
+ },
+ {
+  "id": "c-17",
+  "color": "crimson",
+  "symbol": "8",
+  "file": "cards/classic/faces/crimson-8.svg"
+ },
+ {
+  "id": "c-18",
+  "color": "crimson",
+  "symbol": "9",
+  "file": "cards/classic/faces/crimson-9.svg"
+ },
+ {
+  "id": "c-19",
+  "color": "crimson",
+  "symbol": "9",
+  "file": "cards/classic/faces/crimson-9.svg"
+ },
+ {
+  "id": "c-20",
+  "color": "crimson",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/crimson-HOLD.svg"
+ },
+ {
+  "id": "c-21",
+  "color": "crimson",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/crimson-FLIP.svg"
+ },
+ {
+  "id": "c-22",
+  "color": "crimson",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/crimson-DRAW_2.svg"
+ },
+ {
+  "id": "c-23",
+  "color": "crimson",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/crimson-HOLD.svg"
+ },
+ {
+  "id": "c-24",
+  "color": "crimson",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/crimson-FLIP.svg"
+ },
+ {
+  "id": "c-25",
+  "color": "crimson",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/crimson-DRAW_2.svg"
+ },
+ {
+  "id": "c-26",
+  "color": "cobalt",
+  "symbol": "0",
+  "file": "cards/classic/faces/cobalt-0.svg"
+ },
+ {
+  "id": "c-27",
+  "color": "cobalt",
+  "symbol": "1",
+  "file": "cards/classic/faces/cobalt-1.svg"
+ },
+ {
+  "id": "c-28",
+  "color": "cobalt",
+  "symbol": "1",
+  "file": "cards/classic/faces/cobalt-1.svg"
+ },
+ {
+  "id": "c-29",
+  "color": "cobalt",
+  "symbol": "2",
+  "file": "cards/classic/faces/cobalt-2.svg"
+ },
+ {
+  "id": "c-30",
+  "color": "cobalt",
+  "symbol": "2",
+  "file": "cards/classic/faces/cobalt-2.svg"
+ },
+ {
+  "id": "c-31",
+  "color": "cobalt",
+  "symbol": "3",
+  "file": "cards/classic/faces/cobalt-3.svg"
+ },
+ {
+  "id": "c-32",
+  "color": "cobalt",
+  "symbol": "3",
+  "file": "cards/classic/faces/cobalt-3.svg"
+ },
+ {
+  "id": "c-33",
+  "color": "cobalt",
+  "symbol": "4",
+  "file": "cards/classic/faces/cobalt-4.svg"
+ },
+ {
+  "id": "c-34",
+  "color": "cobalt",
+  "symbol": "4",
+  "file": "cards/classic/faces/cobalt-4.svg"
+ },
+ {
+  "id": "c-35",
+  "color": "cobalt",
+  "symbol": "5",
+  "file": "cards/classic/faces/cobalt-5.svg"
+ },
+ {
+  "id": "c-36",
+  "color": "cobalt",
+  "symbol": "5",
+  "file": "cards/classic/faces/cobalt-5.svg"
+ },
+ {
+  "id": "c-37",
+  "color": "cobalt",
+  "symbol": "6",
+  "file": "cards/classic/faces/cobalt-6.svg"
+ },
+ {
+  "id": "c-38",
+  "color": "cobalt",
+  "symbol": "6",
+  "file": "cards/classic/faces/cobalt-6.svg"
+ },
+ {
+  "id": "c-39",
+  "color": "cobalt",
+  "symbol": "7",
+  "file": "cards/classic/faces/cobalt-7.svg"
+ },
+ {
+  "id": "c-40",
+  "color": "cobalt",
+  "symbol": "7",
+  "file": "cards/classic/faces/cobalt-7.svg"
+ },
+ {
+  "id": "c-41",
+  "color": "cobalt",
+  "symbol": "8",
+  "file": "cards/classic/faces/cobalt-8.svg"
+ },
+ {
+  "id": "c-42",
+  "color": "cobalt",
+  "symbol": "8",
+  "file": "cards/classic/faces/cobalt-8.svg"
+ },
+ {
+  "id": "c-43",
+  "color": "cobalt",
+  "symbol": "9",
+  "file": "cards/classic/faces/cobalt-9.svg"
+ },
+ {
+  "id": "c-44",
+  "color": "cobalt",
+  "symbol": "9",
+  "file": "cards/classic/faces/cobalt-9.svg"
+ },
+ {
+  "id": "c-45",
+  "color": "cobalt",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/cobalt-HOLD.svg"
+ },
+ {
+  "id": "c-46",
+  "color": "cobalt",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/cobalt-FLIP.svg"
+ },
+ {
+  "id": "c-47",
+  "color": "cobalt",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/cobalt-DRAW_2.svg"
+ },
+ {
+  "id": "c-48",
+  "color": "cobalt",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/cobalt-HOLD.svg"
+ },
+ {
+  "id": "c-49",
+  "color": "cobalt",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/cobalt-FLIP.svg"
+ },
+ {
+  "id": "c-50",
+  "color": "cobalt",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/cobalt-DRAW_2.svg"
+ },
+ {
+  "id": "c-51",
+  "color": "jade",
+  "symbol": "0",
+  "file": "cards/classic/faces/jade-0.svg"
+ },
+ {
+  "id": "c-52",
+  "color": "jade",
+  "symbol": "1",
+  "file": "cards/classic/faces/jade-1.svg"
+ },
+ {
+  "id": "c-53",
+  "color": "jade",
+  "symbol": "1",
+  "file": "cards/classic/faces/jade-1.svg"
+ },
+ {
+  "id": "c-54",
+  "color": "jade",
+  "symbol": "2",
+  "file": "cards/classic/faces/jade-2.svg"
+ },
+ {
+  "id": "c-55",
+  "color": "jade",
+  "symbol": "2",
+  "file": "cards/classic/faces/jade-2.svg"
+ },
+ {
+  "id": "c-56",
+  "color": "jade",
+  "symbol": "3",
+  "file": "cards/classic/faces/jade-3.svg"
+ },
+ {
+  "id": "c-57",
+  "color": "jade",
+  "symbol": "3",
+  "file": "cards/classic/faces/jade-3.svg"
+ },
+ {
+  "id": "c-58",
+  "color": "jade",
+  "symbol": "4",
+  "file": "cards/classic/faces/jade-4.svg"
+ },
+ {
+  "id": "c-59",
+  "color": "jade",
+  "symbol": "4",
+  "file": "cards/classic/faces/jade-4.svg"
+ },
+ {
+  "id": "c-60",
+  "color": "jade",
+  "symbol": "5",
+  "file": "cards/classic/faces/jade-5.svg"
+ },
+ {
+  "id": "c-61",
+  "color": "jade",
+  "symbol": "5",
+  "file": "cards/classic/faces/jade-5.svg"
+ },
+ {
+  "id": "c-62",
+  "color": "jade",
+  "symbol": "6",
+  "file": "cards/classic/faces/jade-6.svg"
+ },
+ {
+  "id": "c-63",
+  "color": "jade",
+  "symbol": "6",
+  "file": "cards/classic/faces/jade-6.svg"
+ },
+ {
+  "id": "c-64",
+  "color": "jade",
+  "symbol": "7",
+  "file": "cards/classic/faces/jade-7.svg"
+ },
+ {
+  "id": "c-65",
+  "color": "jade",
+  "symbol": "7",
+  "file": "cards/classic/faces/jade-7.svg"
+ },
+ {
+  "id": "c-66",
+  "color": "jade",
+  "symbol": "8",
+  "file": "cards/classic/faces/jade-8.svg"
+ },
+ {
+  "id": "c-67",
+  "color": "jade",
+  "symbol": "8",
+  "file": "cards/classic/faces/jade-8.svg"
+ },
+ {
+  "id": "c-68",
+  "color": "jade",
+  "symbol": "9",
+  "file": "cards/classic/faces/jade-9.svg"
+ },
+ {
+  "id": "c-69",
+  "color": "jade",
+  "symbol": "9",
+  "file": "cards/classic/faces/jade-9.svg"
+ },
+ {
+  "id": "c-70",
+  "color": "jade",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/jade-HOLD.svg"
+ },
+ {
+  "id": "c-71",
+  "color": "jade",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/jade-FLIP.svg"
+ },
+ {
+  "id": "c-72",
+  "color": "jade",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/jade-DRAW_2.svg"
+ },
+ {
+  "id": "c-73",
+  "color": "jade",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/jade-HOLD.svg"
+ },
+ {
+  "id": "c-74",
+  "color": "jade",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/jade-FLIP.svg"
+ },
+ {
+  "id": "c-75",
+  "color": "jade",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/jade-DRAW_2.svg"
+ },
+ {
+  "id": "c-76",
+  "color": "gold",
+  "symbol": "0",
+  "file": "cards/classic/faces/gold-0.svg"
+ },
+ {
+  "id": "c-77",
+  "color": "gold",
+  "symbol": "1",
+  "file": "cards/classic/faces/gold-1.svg"
+ },
+ {
+  "id": "c-78",
+  "color": "gold",
+  "symbol": "1",
+  "file": "cards/classic/faces/gold-1.svg"
+ },
+ {
+  "id": "c-79",
+  "color": "gold",
+  "symbol": "2",
+  "file": "cards/classic/faces/gold-2.svg"
+ },
+ {
+  "id": "c-80",
+  "color": "gold",
+  "symbol": "2",
+  "file": "cards/classic/faces/gold-2.svg"
+ },
+ {
+  "id": "c-81",
+  "color": "gold",
+  "symbol": "3",
+  "file": "cards/classic/faces/gold-3.svg"
+ },
+ {
+  "id": "c-82",
+  "color": "gold",
+  "symbol": "3",
+  "file": "cards/classic/faces/gold-3.svg"
+ },
+ {
+  "id": "c-83",
+  "color": "gold",
+  "symbol": "4",
+  "file": "cards/classic/faces/gold-4.svg"
+ },
+ {
+  "id": "c-84",
+  "color": "gold",
+  "symbol": "4",
+  "file": "cards/classic/faces/gold-4.svg"
+ },
+ {
+  "id": "c-85",
+  "color": "gold",
+  "symbol": "5",
+  "file": "cards/classic/faces/gold-5.svg"
+ },
+ {
+  "id": "c-86",
+  "color": "gold",
+  "symbol": "5",
+  "file": "cards/classic/faces/gold-5.svg"
+ },
+ {
+  "id": "c-87",
+  "color": "gold",
+  "symbol": "6",
+  "file": "cards/classic/faces/gold-6.svg"
+ },
+ {
+  "id": "c-88",
+  "color": "gold",
+  "symbol": "6",
+  "file": "cards/classic/faces/gold-6.svg"
+ },
+ {
+  "id": "c-89",
+  "color": "gold",
+  "symbol": "7",
+  "file": "cards/classic/faces/gold-7.svg"
+ },
+ {
+  "id": "c-90",
+  "color": "gold",
+  "symbol": "7",
+  "file": "cards/classic/faces/gold-7.svg"
+ },
+ {
+  "id": "c-91",
+  "color": "gold",
+  "symbol": "8",
+  "file": "cards/classic/faces/gold-8.svg"
+ },
+ {
+  "id": "c-92",
+  "color": "gold",
+  "symbol": "8",
+  "file": "cards/classic/faces/gold-8.svg"
+ },
+ {
+  "id": "c-93",
+  "color": "gold",
+  "symbol": "9",
+  "file": "cards/classic/faces/gold-9.svg"
+ },
+ {
+  "id": "c-94",
+  "color": "gold",
+  "symbol": "9",
+  "file": "cards/classic/faces/gold-9.svg"
+ },
+ {
+  "id": "c-95",
+  "color": "gold",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/gold-HOLD.svg"
+ },
+ {
+  "id": "c-96",
+  "color": "gold",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/gold-FLIP.svg"
+ },
+ {
+  "id": "c-97",
+  "color": "gold",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/gold-DRAW_2.svg"
+ },
+ {
+  "id": "c-98",
+  "color": "gold",
+  "symbol": "HOLD",
+  "file": "cards/classic/faces/gold-HOLD.svg"
+ },
+ {
+  "id": "c-99",
+  "color": "gold",
+  "symbol": "FLIP",
+  "file": "cards/classic/faces/gold-FLIP.svg"
+ },
+ {
+  "id": "c-100",
+  "color": "gold",
+  "symbol": "DRAW_2",
+  "file": "cards/classic/faces/gold-DRAW_2.svg"
+ },
+ {
+  "id": "c-101",
+  "color": "prism",
+  "symbol": "PRISM",
+  "file": "cards/classic/faces/prism-PRISM.svg"
+ },
+ {
+  "id": "c-102",
+  "color": "prism",
+  "symbol": "PRISM_DRAW_4",
+  "file": "cards/classic/faces/prism-PRISM_DRAW_4.svg"
+ },
+ {
+  "id": "c-103",
+  "color": "prism",
+  "symbol": "PRISM",
+  "file": "cards/classic/faces/prism-PRISM.svg"
+ },
+ {
+  "id": "c-104",
+  "color": "prism",
+  "symbol": "PRISM_DRAW_4",
+  "file": "cards/classic/faces/prism-PRISM_DRAW_4.svg"
+ },
+ {
+  "id": "c-105",
+  "color": "prism",
+  "symbol": "PRISM",
+  "file": "cards/classic/faces/prism-PRISM.svg"
+ },
+ {
+  "id": "c-106",
+  "color": "prism",
+  "symbol": "PRISM_DRAW_4",
+  "file": "cards/classic/faces/prism-PRISM_DRAW_4.svg"
+ },
+ {
+  "id": "c-107",
+  "color": "prism",
+  "symbol": "PRISM",
+  "file": "cards/classic/faces/prism-PRISM.svg"
+ },
+ {
+  "id": "c-108",
+  "color": "prism",
+  "symbol": "PRISM_DRAW_4",
+  "file": "cards/classic/faces/prism-PRISM_DRAW_4.svg"
+ }
+]

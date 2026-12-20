@@ -1,0 +1,42 @@
+{
+  "name": "@playcircle/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@playcircle/core": "workspace:*",
+    "@playcircle/protocol": "workspace:*",
+    "@playcircle/storage": "workspace:*",
+    "@playcircle/game-snakes-ladders": "workspace:*",
+    "@playcircle/game-truth-or-dare": "workspace:*",
+    "@playcircle/game-ludo": "workspace:*",
+    "@playcircle/game-cards": "workspace:*",
+    "@playcircle/game-chess": "workspace:*",
+    "@playcircle/bots": "workspace:*",
+    "lucide-react": "^0.483.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.4.0",
+    "socket.io-client": "^4.8.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@testing-library/react": "^16.2.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.14",
+    "vite": "^6.2.2",
+    "vite-plugin-pwa": "^0.21.2",
+    "workbox-window": "^7.3.0"
+  }
+}

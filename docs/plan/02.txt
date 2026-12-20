@@ -1,0 +1,11 @@
+02  Three ways to play
+Online with a room code
+Deepak selects a game, enters a nickname and creates a private room. The server returns a unique six-character code, invitation link and QR code. Friends open the same website, choose Join Room and enter the code. Show player names, connection status and a readable rules summary before everyone marks Ready.
+The host can add bots, change settings, remove lobby members, lock entry or transfer ownership. A rule change clears readiness. Start only with the required number of ready seats. End with standings, Rematch and Return to Lobby.
+Offline on one device
+Select Play Offline, enter local names, choose colours or avatars, then confirm the rules. Keep public boards visible. For private hands, hide cards before passing the phone. Show the next name and a Reveal button. Hide the hand again when the app loses focus or reloads.
+Save after each move. On reopening, show the game, players and last save time. Offer Resume or Start New and confirm before replacing a save. This privacy screen protects against casual viewing by the next player.
+Wi-Fi or hotspot without internet
+Connect a laptop and guest devices to the same network. The laptop runs a small Node.js program that serves the game files and room connections. Display the laptop’s reachable local address, port and QR code. Guests scan it or type the address into a browser, then join the local room.
+A phone can provide the hotspot if devices can communicate through it. The laptop still runs the server. With phones alone, use same-device play offline or use online rooms when internet is available.
+If a QR code fails, check the network, laptop firewall, address and hotspot isolation. Keep the laptop awake. Transferring lobby controls cannot keep the match alive if the laptop shuts down.

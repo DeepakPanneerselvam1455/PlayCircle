@@ -1,0 +1,11 @@
+34  Verification and maintenance
+Test unstable connections
+Rehearse on a controlled local server. Start with four players, then add 250 ms round-trip delay, simulate 2% packet loss and deliberately discard an acknowledgement after a committed roll. Disconnect one seat for 10 seconds, then repeat for 119 and 121 seconds in separate trials. Repeat a reconnect ten times. These are stress conditions, separate from normal speed targets.
+Verify one controller per seat, no duplicate move, correct room owner and matching public versions. Within grace restore the correct private view. After expiry show the agreed seat outcome. During a timed chess trial keep the authoritative clock running. Never trust client clock changes.
+Protect the build
+Commit a lockfile. Run frozen installation, type checks, lint, tests, dependency audit, licence inventory and a production build. Examine new direct and transitive dependencies, scripts and actionable advisories. Hold a release with unresolved critical exposure or unclear redistribution rights. Keep a local path when free automation quotas end.
+Planned updates and unplanned restarts
+For planned updates stop new admissions, alert connected rooms and give a proposed 15-minute finish window. Postpone a voluntary incompatible deployment if players are still active, where the host permits. Keep the old service worker active until the current game ends. Do not reload a live board without consent.
+Deploy a compatible revision, check health, open a trial room and verify old-client handling before restoring admissions. An unplanned restart can bypass this process. The baseline has no durable online room recovery. Never infer a result or winner from a lost match.
+Future recovery gate
+Enable persistence only if the spending cap and privacy constraints hold. Restart after an accepted action but before its acknowledgement. Verify the same state, seat ownership, remaining clock and retry outcome. Purge expired data. Until this passes, continue showing the in-memory warning.

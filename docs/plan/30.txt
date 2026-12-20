@@ -1,0 +1,13 @@
+30  Performance and device tests
+Targets to measure
+Use the same named phone, laptop, browser builds and network for repeat runs. Record device memory, connection speed, round-trip time, region and build. Report cold server wake time separately. These are proposed goals, with no measured results yet.
+First usable page on an awake service under 4 seconds initially, then under 3. Cached offline launch under 3 seconds initially, then under 2.
+Measure from tap to confirmed view over at least 100 actions per mode. The 95th percentile should be below 500 ms online and 200 ms on LAN initially. Later aim for 300 ms and 100 ms.
+Rejoin within 10 seconds once both network and server are ready. Later aim for 5 seconds. Never apply a retried action twice.
+Aim for at least 30 frames per second on the reference phone, then 60 where possible. Compare memory before and after ten rematches and investigate retained rooms or timers.
+Target 85% core engine line and branch coverage initially and 95% later. Independently require zero unauthorized private-hand disclosures and zero duplicate state changes in the suite.
+Browser matrix
+Android Chrome and iPhone Safari. Test installation where available, airplane-mode launch, touch, rotation, background calls and returning after a screen lock.
+Desktop Chrome, Edge and Firefox. Test ordinary browser play, keyboard access, refresh, two tabs and network loss. Offer browser play if installation is unavailable.
+Laptop plus guest phones. With internet disabled, join by QR and manual address. Repeat with the host asleep and with client isolation enabled. Show an actionable error in each failed case.
+Use Vitest with deterministic rolls for edge cases and Playwright contexts for separate seats. Run Artillery locally on a controlled server for capacity tests. Local throughput does not establish the free provider’s capacity.

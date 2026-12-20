@@ -1,0 +1,13 @@
+07  Technology and responsibilities
+Browser application
+React and TypeScript build reusable game screens with shared definitions for players, actions and results. Vite runs development and compiles the site.
+React Router handles navigation. Zustand holds the current screen, local settings and the player’s permitted view of the match.
+Tailwind CSS and optional shadcn/ui components provide responsive controls. SVG keeps boards sharp. Motion animates moves and Howler.js plays local audio. Lucide supplies interface icons.
+The web manifest supplies the name, icons and launch mode. Use vite-plugin-pwa with Workbox to cache the interface, game code, prompts, fonts, artwork, sounds and any offline bot files.
+Dexie wraps IndexedDB for preferences, local profiles, game snapshots and results. Store a schema version so updates can migrate old saves.
+Shared rules and servers
+Keep game rules in plain TypeScript without React, network or database dependencies. A local adapter runs them on one device. Online and LAN servers run the same rules for everyone in a room.
+Use Node.js and Fastify to serve files and health checks. Socket.IO carries room and game events. Zod validates messages. Use a locally bundled QR encoder so invitations also work without internet.
+Use chess.js for legal moves and board evaluation. Run an optional Stockfish computer opponent in a Web Worker so thinking does not freeze the board. Review distribution obligations before including its files.
+Development and testing
+Use Git and GitHub for history, pnpm workspaces for sharing packages, ESLint and Prettier for consistency, Vitest for rules and Playwright for multiple browser sessions. Add a build coordinator only when the workspace needs it.

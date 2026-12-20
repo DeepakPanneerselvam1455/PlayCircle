@@ -1,0 +1,14 @@
+PlayCircle Master Project Documentation V3.0
+PlayCircle lets friends play through a single installable website. The spending limit is ₹0 upfront and ₹0 per month. The first playable release is V0.3, when four players can finish Snakes and Ladders in each of three connection modes.
+Decisions that govern the build
+Players use a browser or installed Progressive Web App (PWA). No APK, native client, app store, mandatory account, paid API or advertising.
+Join online by code, share one device offline, or join through a private network with a laptop running the local server. A phone hotspot can provide the network.
+Build two original card modes inspired by the requested UNO editions, Truth or Dare, Ludo, Snakes and Ladders, and Chess. PlayCircle is the working name.
+What changed in this edition
+The first review produced 25 recommendations. The second added 15 on sessions, recovery, timing, storage and release quality. Each has a decision and a check. The plan also resolves the challenge rule and adds a 15% planning allowance.
+Reading guide
+02–06 cover play modes, budget, milestones and screen designs.
+07–15 describe the stack, repository, room events, clocks and storage.
+16–24 cover game rules, consent, bots, fairness and errors.
+25–29 track all 40 review items. Sections 30–36 cover tests, deployment, hosting, first tasks and sources.
+This is a development specification. The app, laptop launcher and test results are future work. Estimates and proposed defaults can change within the fixed budget and PWA scope.

@@ -1,0 +1,11 @@
+31  Acceptance checklist
+Release checks
+Online. Four browsers join one room. A duplicate roll changes state once. A stale action refreshes the view. A reconnect restores the correct seat.
+Offline. Launch in airplane mode after setup. Play, close, reopen and resume. Verify no essential file needs a network request.
+LAN. Disconnect internet, scan the laptop QR code from two phones and complete a match. Test manual address entry and server loss.
+Games. From 97 a roll of 2 slides to 11, 3 wins and 4 stays. Test third-six cancellation, hidden hands, penalty thresholds, prompt exhaustion, en passant and draw claims.
+Usability. Check small screens, touch controls, keyboard use, colour-independent symbols, sound toggles, reduced motion and readable errors.
+Budget. Confirm the free service, no paid extras and a working offline fallback. Document what happens after a server restart.
+Four friends test the first release
+Deepak starts a locked-on-start room with Rahul, Priya and Arjun. Each joins using a distinct session. Priya retries a roll after losing the acknowledgement. Everyone sees one roll and the same next turn. Deepak drops out for 31 seconds. Rahul receives lobby control. Deepak returns within the grace window and finishes in the same seat.
+Repeat on the laptop network without internet. For same-device play, close the app after a roll instead of disconnecting a player. Reopen in airplane mode, verify the same position and finish. Record every failure before moving to V0.4.

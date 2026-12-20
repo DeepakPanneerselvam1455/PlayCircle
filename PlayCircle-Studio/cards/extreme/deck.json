@@ -1,0 +1,986 @@
+[
+ {
+  "id": "c-1",
+  "color": "crimson",
+  "symbol": "0",
+  "file": "cards/extreme/faces/crimson-0.svg"
+ },
+ {
+  "id": "c-2",
+  "color": "crimson",
+  "symbol": "0",
+  "file": "cards/extreme/faces/crimson-0.svg"
+ },
+ {
+  "id": "c-3",
+  "color": "crimson",
+  "symbol": "1",
+  "file": "cards/extreme/faces/crimson-1.svg"
+ },
+ {
+  "id": "c-4",
+  "color": "crimson",
+  "symbol": "1",
+  "file": "cards/extreme/faces/crimson-1.svg"
+ },
+ {
+  "id": "c-5",
+  "color": "crimson",
+  "symbol": "2",
+  "file": "cards/extreme/faces/crimson-2.svg"
+ },
+ {
+  "id": "c-6",
+  "color": "crimson",
+  "symbol": "2",
+  "file": "cards/extreme/faces/crimson-2.svg"
+ },
+ {
+  "id": "c-7",
+  "color": "crimson",
+  "symbol": "3",
+  "file": "cards/extreme/faces/crimson-3.svg"
+ },
+ {
+  "id": "c-8",
+  "color": "crimson",
+  "symbol": "3",
+  "file": "cards/extreme/faces/crimson-3.svg"
+ },
+ {
+  "id": "c-9",
+  "color": "crimson",
+  "symbol": "4",
+  "file": "cards/extreme/faces/crimson-4.svg"
+ },
+ {
+  "id": "c-10",
+  "color": "crimson",
+  "symbol": "4",
+  "file": "cards/extreme/faces/crimson-4.svg"
+ },
+ {
+  "id": "c-11",
+  "color": "crimson",
+  "symbol": "5",
+  "file": "cards/extreme/faces/crimson-5.svg"
+ },
+ {
+  "id": "c-12",
+  "color": "crimson",
+  "symbol": "5",
+  "file": "cards/extreme/faces/crimson-5.svg"
+ },
+ {
+  "id": "c-13",
+  "color": "crimson",
+  "symbol": "6",
+  "file": "cards/extreme/faces/crimson-6.svg"
+ },
+ {
+  "id": "c-14",
+  "color": "crimson",
+  "symbol": "6",
+  "file": "cards/extreme/faces/crimson-6.svg"
+ },
+ {
+  "id": "c-15",
+  "color": "crimson",
+  "symbol": "7",
+  "file": "cards/extreme/faces/crimson-7.svg"
+ },
+ {
+  "id": "c-16",
+  "color": "crimson",
+  "symbol": "7",
+  "file": "cards/extreme/faces/crimson-7.svg"
+ },
+ {
+  "id": "c-17",
+  "color": "crimson",
+  "symbol": "8",
+  "file": "cards/extreme/faces/crimson-8.svg"
+ },
+ {
+  "id": "c-18",
+  "color": "crimson",
+  "symbol": "8",
+  "file": "cards/extreme/faces/crimson-8.svg"
+ },
+ {
+  "id": "c-19",
+  "color": "crimson",
+  "symbol": "9",
+  "file": "cards/extreme/faces/crimson-9.svg"
+ },
+ {
+  "id": "c-20",
+  "color": "crimson",
+  "symbol": "9",
+  "file": "cards/extreme/faces/crimson-9.svg"
+ },
+ {
+  "id": "c-21",
+  "color": "crimson",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/crimson-HOLD.svg"
+ },
+ {
+  "id": "c-22",
+  "color": "crimson",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/crimson-FLIP.svg"
+ },
+ {
+  "id": "c-23",
+  "color": "crimson",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/crimson-DRAW_2.svg"
+ },
+ {
+  "id": "c-24",
+  "color": "crimson",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/crimson-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-25",
+  "color": "crimson",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/crimson-HOLD.svg"
+ },
+ {
+  "id": "c-26",
+  "color": "crimson",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/crimson-FLIP.svg"
+ },
+ {
+  "id": "c-27",
+  "color": "crimson",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/crimson-DRAW_2.svg"
+ },
+ {
+  "id": "c-28",
+  "color": "crimson",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/crimson-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-29",
+  "color": "crimson",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/crimson-HOLD.svg"
+ },
+ {
+  "id": "c-30",
+  "color": "crimson",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/crimson-FLIP.svg"
+ },
+ {
+  "id": "c-31",
+  "color": "crimson",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/crimson-DRAW_2.svg"
+ },
+ {
+  "id": "c-32",
+  "color": "crimson",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/crimson-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-33",
+  "color": "crimson",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/crimson-DRAW_4.svg"
+ },
+ {
+  "id": "c-34",
+  "color": "crimson",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/crimson-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-35",
+  "color": "crimson",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/crimson-DRAW_4.svg"
+ },
+ {
+  "id": "c-36",
+  "color": "crimson",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/crimson-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-37",
+  "color": "cobalt",
+  "symbol": "0",
+  "file": "cards/extreme/faces/cobalt-0.svg"
+ },
+ {
+  "id": "c-38",
+  "color": "cobalt",
+  "symbol": "0",
+  "file": "cards/extreme/faces/cobalt-0.svg"
+ },
+ {
+  "id": "c-39",
+  "color": "cobalt",
+  "symbol": "1",
+  "file": "cards/extreme/faces/cobalt-1.svg"
+ },
+ {
+  "id": "c-40",
+  "color": "cobalt",
+  "symbol": "1",
+  "file": "cards/extreme/faces/cobalt-1.svg"
+ },
+ {
+  "id": "c-41",
+  "color": "cobalt",
+  "symbol": "2",
+  "file": "cards/extreme/faces/cobalt-2.svg"
+ },
+ {
+  "id": "c-42",
+  "color": "cobalt",
+  "symbol": "2",
+  "file": "cards/extreme/faces/cobalt-2.svg"
+ },
+ {
+  "id": "c-43",
+  "color": "cobalt",
+  "symbol": "3",
+  "file": "cards/extreme/faces/cobalt-3.svg"
+ },
+ {
+  "id": "c-44",
+  "color": "cobalt",
+  "symbol": "3",
+  "file": "cards/extreme/faces/cobalt-3.svg"
+ },
+ {
+  "id": "c-45",
+  "color": "cobalt",
+  "symbol": "4",
+  "file": "cards/extreme/faces/cobalt-4.svg"
+ },
+ {
+  "id": "c-46",
+  "color": "cobalt",
+  "symbol": "4",
+  "file": "cards/extreme/faces/cobalt-4.svg"
+ },
+ {
+  "id": "c-47",
+  "color": "cobalt",
+  "symbol": "5",
+  "file": "cards/extreme/faces/cobalt-5.svg"
+ },
+ {
+  "id": "c-48",
+  "color": "cobalt",
+  "symbol": "5",
+  "file": "cards/extreme/faces/cobalt-5.svg"
+ },
+ {
+  "id": "c-49",
+  "color": "cobalt",
+  "symbol": "6",
+  "file": "cards/extreme/faces/cobalt-6.svg"
+ },
+ {
+  "id": "c-50",
+  "color": "cobalt",
+  "symbol": "6",
+  "file": "cards/extreme/faces/cobalt-6.svg"
+ },
+ {
+  "id": "c-51",
+  "color": "cobalt",
+  "symbol": "7",
+  "file": "cards/extreme/faces/cobalt-7.svg"
+ },
+ {
+  "id": "c-52",
+  "color": "cobalt",
+  "symbol": "7",
+  "file": "cards/extreme/faces/cobalt-7.svg"
+ },
+ {
+  "id": "c-53",
+  "color": "cobalt",
+  "symbol": "8",
+  "file": "cards/extreme/faces/cobalt-8.svg"
+ },
+ {
+  "id": "c-54",
+  "color": "cobalt",
+  "symbol": "8",
+  "file": "cards/extreme/faces/cobalt-8.svg"
+ },
+ {
+  "id": "c-55",
+  "color": "cobalt",
+  "symbol": "9",
+  "file": "cards/extreme/faces/cobalt-9.svg"
+ },
+ {
+  "id": "c-56",
+  "color": "cobalt",
+  "symbol": "9",
+  "file": "cards/extreme/faces/cobalt-9.svg"
+ },
+ {
+  "id": "c-57",
+  "color": "cobalt",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/cobalt-HOLD.svg"
+ },
+ {
+  "id": "c-58",
+  "color": "cobalt",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/cobalt-FLIP.svg"
+ },
+ {
+  "id": "c-59",
+  "color": "cobalt",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/cobalt-DRAW_2.svg"
+ },
+ {
+  "id": "c-60",
+  "color": "cobalt",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/cobalt-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-61",
+  "color": "cobalt",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/cobalt-HOLD.svg"
+ },
+ {
+  "id": "c-62",
+  "color": "cobalt",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/cobalt-FLIP.svg"
+ },
+ {
+  "id": "c-63",
+  "color": "cobalt",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/cobalt-DRAW_2.svg"
+ },
+ {
+  "id": "c-64",
+  "color": "cobalt",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/cobalt-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-65",
+  "color": "cobalt",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/cobalt-HOLD.svg"
+ },
+ {
+  "id": "c-66",
+  "color": "cobalt",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/cobalt-FLIP.svg"
+ },
+ {
+  "id": "c-67",
+  "color": "cobalt",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/cobalt-DRAW_2.svg"
+ },
+ {
+  "id": "c-68",
+  "color": "cobalt",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/cobalt-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-69",
+  "color": "cobalt",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/cobalt-DRAW_4.svg"
+ },
+ {
+  "id": "c-70",
+  "color": "cobalt",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/cobalt-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-71",
+  "color": "cobalt",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/cobalt-DRAW_4.svg"
+ },
+ {
+  "id": "c-72",
+  "color": "cobalt",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/cobalt-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-73",
+  "color": "jade",
+  "symbol": "0",
+  "file": "cards/extreme/faces/jade-0.svg"
+ },
+ {
+  "id": "c-74",
+  "color": "jade",
+  "symbol": "0",
+  "file": "cards/extreme/faces/jade-0.svg"
+ },
+ {
+  "id": "c-75",
+  "color": "jade",
+  "symbol": "1",
+  "file": "cards/extreme/faces/jade-1.svg"
+ },
+ {
+  "id": "c-76",
+  "color": "jade",
+  "symbol": "1",
+  "file": "cards/extreme/faces/jade-1.svg"
+ },
+ {
+  "id": "c-77",
+  "color": "jade",
+  "symbol": "2",
+  "file": "cards/extreme/faces/jade-2.svg"
+ },
+ {
+  "id": "c-78",
+  "color": "jade",
+  "symbol": "2",
+  "file": "cards/extreme/faces/jade-2.svg"
+ },
+ {
+  "id": "c-79",
+  "color": "jade",
+  "symbol": "3",
+  "file": "cards/extreme/faces/jade-3.svg"
+ },
+ {
+  "id": "c-80",
+  "color": "jade",
+  "symbol": "3",
+  "file": "cards/extreme/faces/jade-3.svg"
+ },
+ {
+  "id": "c-81",
+  "color": "jade",
+  "symbol": "4",
+  "file": "cards/extreme/faces/jade-4.svg"
+ },
+ {
+  "id": "c-82",
+  "color": "jade",
+  "symbol": "4",
+  "file": "cards/extreme/faces/jade-4.svg"
+ },
+ {
+  "id": "c-83",
+  "color": "jade",
+  "symbol": "5",
+  "file": "cards/extreme/faces/jade-5.svg"
+ },
+ {
+  "id": "c-84",
+  "color": "jade",
+  "symbol": "5",
+  "file": "cards/extreme/faces/jade-5.svg"
+ },
+ {
+  "id": "c-85",
+  "color": "jade",
+  "symbol": "6",
+  "file": "cards/extreme/faces/jade-6.svg"
+ },
+ {
+  "id": "c-86",
+  "color": "jade",
+  "symbol": "6",
+  "file": "cards/extreme/faces/jade-6.svg"
+ },
+ {
+  "id": "c-87",
+  "color": "jade",
+  "symbol": "7",
+  "file": "cards/extreme/faces/jade-7.svg"
+ },
+ {
+  "id": "c-88",
+  "color": "jade",
+  "symbol": "7",
+  "file": "cards/extreme/faces/jade-7.svg"
+ },
+ {
+  "id": "c-89",
+  "color": "jade",
+  "symbol": "8",
+  "file": "cards/extreme/faces/jade-8.svg"
+ },
+ {
+  "id": "c-90",
+  "color": "jade",
+  "symbol": "8",
+  "file": "cards/extreme/faces/jade-8.svg"
+ },
+ {
+  "id": "c-91",
+  "color": "jade",
+  "symbol": "9",
+  "file": "cards/extreme/faces/jade-9.svg"
+ },
+ {
+  "id": "c-92",
+  "color": "jade",
+  "symbol": "9",
+  "file": "cards/extreme/faces/jade-9.svg"
+ },
+ {
+  "id": "c-93",
+  "color": "jade",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/jade-HOLD.svg"
+ },
+ {
+  "id": "c-94",
+  "color": "jade",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/jade-FLIP.svg"
+ },
+ {
+  "id": "c-95",
+  "color": "jade",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/jade-DRAW_2.svg"
+ },
+ {
+  "id": "c-96",
+  "color": "jade",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/jade-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-97",
+  "color": "jade",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/jade-HOLD.svg"
+ },
+ {
+  "id": "c-98",
+  "color": "jade",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/jade-FLIP.svg"
+ },
+ {
+  "id": "c-99",
+  "color": "jade",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/jade-DRAW_2.svg"
+ },
+ {
+  "id": "c-100",
+  "color": "jade",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/jade-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-101",
+  "color": "jade",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/jade-HOLD.svg"
+ },
+ {
+  "id": "c-102",
+  "color": "jade",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/jade-FLIP.svg"
+ },
+ {
+  "id": "c-103",
+  "color": "jade",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/jade-DRAW_2.svg"
+ },
+ {
+  "id": "c-104",
+  "color": "jade",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/jade-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-105",
+  "color": "jade",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/jade-DRAW_4.svg"
+ },
+ {
+  "id": "c-106",
+  "color": "jade",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/jade-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-107",
+  "color": "jade",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/jade-DRAW_4.svg"
+ },
+ {
+  "id": "c-108",
+  "color": "jade",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/jade-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-109",
+  "color": "gold",
+  "symbol": "0",
+  "file": "cards/extreme/faces/gold-0.svg"
+ },
+ {
+  "id": "c-110",
+  "color": "gold",
+  "symbol": "0",
+  "file": "cards/extreme/faces/gold-0.svg"
+ },
+ {
+  "id": "c-111",
+  "color": "gold",
+  "symbol": "1",
+  "file": "cards/extreme/faces/gold-1.svg"
+ },
+ {
+  "id": "c-112",
+  "color": "gold",
+  "symbol": "1",
+  "file": "cards/extreme/faces/gold-1.svg"
+ },
+ {
+  "id": "c-113",
+  "color": "gold",
+  "symbol": "2",
+  "file": "cards/extreme/faces/gold-2.svg"
+ },
+ {
+  "id": "c-114",
+  "color": "gold",
+  "symbol": "2",
+  "file": "cards/extreme/faces/gold-2.svg"
+ },
+ {
+  "id": "c-115",
+  "color": "gold",
+  "symbol": "3",
+  "file": "cards/extreme/faces/gold-3.svg"
+ },
+ {
+  "id": "c-116",
+  "color": "gold",
+  "symbol": "3",
+  "file": "cards/extreme/faces/gold-3.svg"
+ },
+ {
+  "id": "c-117",
+  "color": "gold",
+  "symbol": "4",
+  "file": "cards/extreme/faces/gold-4.svg"
+ },
+ {
+  "id": "c-118",
+  "color": "gold",
+  "symbol": "4",
+  "file": "cards/extreme/faces/gold-4.svg"
+ },
+ {
+  "id": "c-119",
+  "color": "gold",
+  "symbol": "5",
+  "file": "cards/extreme/faces/gold-5.svg"
+ },
+ {
+  "id": "c-120",
+  "color": "gold",
+  "symbol": "5",
+  "file": "cards/extreme/faces/gold-5.svg"
+ },
+ {
+  "id": "c-121",
+  "color": "gold",
+  "symbol": "6",
+  "file": "cards/extreme/faces/gold-6.svg"
+ },
+ {
+  "id": "c-122",
+  "color": "gold",
+  "symbol": "6",
+  "file": "cards/extreme/faces/gold-6.svg"
+ },
+ {
+  "id": "c-123",
+  "color": "gold",
+  "symbol": "7",
+  "file": "cards/extreme/faces/gold-7.svg"
+ },
+ {
+  "id": "c-124",
+  "color": "gold",
+  "symbol": "7",
+  "file": "cards/extreme/faces/gold-7.svg"
+ },
+ {
+  "id": "c-125",
+  "color": "gold",
+  "symbol": "8",
+  "file": "cards/extreme/faces/gold-8.svg"
+ },
+ {
+  "id": "c-126",
+  "color": "gold",
+  "symbol": "8",
+  "file": "cards/extreme/faces/gold-8.svg"
+ },
+ {
+  "id": "c-127",
+  "color": "gold",
+  "symbol": "9",
+  "file": "cards/extreme/faces/gold-9.svg"
+ },
+ {
+  "id": "c-128",
+  "color": "gold",
+  "symbol": "9",
+  "file": "cards/extreme/faces/gold-9.svg"
+ },
+ {
+  "id": "c-129",
+  "color": "gold",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/gold-HOLD.svg"
+ },
+ {
+  "id": "c-130",
+  "color": "gold",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/gold-FLIP.svg"
+ },
+ {
+  "id": "c-131",
+  "color": "gold",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/gold-DRAW_2.svg"
+ },
+ {
+  "id": "c-132",
+  "color": "gold",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/gold-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-133",
+  "color": "gold",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/gold-HOLD.svg"
+ },
+ {
+  "id": "c-134",
+  "color": "gold",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/gold-FLIP.svg"
+ },
+ {
+  "id": "c-135",
+  "color": "gold",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/gold-DRAW_2.svg"
+ },
+ {
+  "id": "c-136",
+  "color": "gold",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/gold-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-137",
+  "color": "gold",
+  "symbol": "HOLD",
+  "file": "cards/extreme/faces/gold-HOLD.svg"
+ },
+ {
+  "id": "c-138",
+  "color": "gold",
+  "symbol": "FLIP",
+  "file": "cards/extreme/faces/gold-FLIP.svg"
+ },
+ {
+  "id": "c-139",
+  "color": "gold",
+  "symbol": "DRAW_2",
+  "file": "cards/extreme/faces/gold-DRAW_2.svg"
+ },
+ {
+  "id": "c-140",
+  "color": "gold",
+  "symbol": "PURGE_COLOR",
+  "file": "cards/extreme/faces/gold-PURGE_COLOR.svg"
+ },
+ {
+  "id": "c-141",
+  "color": "gold",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/gold-DRAW_4.svg"
+ },
+ {
+  "id": "c-142",
+  "color": "gold",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/gold-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-143",
+  "color": "gold",
+  "symbol": "DRAW_4",
+  "file": "cards/extreme/faces/gold-DRAW_4.svg"
+ },
+ {
+  "id": "c-144",
+  "color": "gold",
+  "symbol": "HOLD_ALL",
+  "file": "cards/extreme/faces/gold-HOLD_ALL.svg"
+ },
+ {
+  "id": "c-145",
+  "color": "prism",
+  "symbol": "FLIP_DRAW_4",
+  "file": "cards/extreme/faces/prism-FLIP_DRAW_4.svg"
+ },
+ {
+  "id": "c-146",
+  "color": "prism",
+  "symbol": "ROULETTE",
+  "file": "cards/extreme/faces/prism-ROULETTE.svg"
+ },
+ {
+  "id": "c-147",
+  "color": "prism",
+  "symbol": "FLIP_DRAW_4",
+  "file": "cards/extreme/faces/prism-FLIP_DRAW_4.svg"
+ },
+ {
+  "id": "c-148",
+  "color": "prism",
+  "symbol": "ROULETTE",
+  "file": "cards/extreme/faces/prism-ROULETTE.svg"
+ },
+ {
+  "id": "c-149",
+  "color": "prism",
+  "symbol": "FLIP_DRAW_4",
+  "file": "cards/extreme/faces/prism-FLIP_DRAW_4.svg"
+ },
+ {
+  "id": "c-150",
+  "color": "prism",
+  "symbol": "ROULETTE",
+  "file": "cards/extreme/faces/prism-ROULETTE.svg"
+ },
+ {
+  "id": "c-151",
+  "color": "prism",
+  "symbol": "FLIP_DRAW_4",
+  "file": "cards/extreme/faces/prism-FLIP_DRAW_4.svg"
+ },
+ {
+  "id": "c-152",
+  "color": "prism",
+  "symbol": "ROULETTE",
+  "file": "cards/extreme/faces/prism-ROULETTE.svg"
+ },
+ {
+  "id": "c-153",
+  "color": "prism",
+  "symbol": "FLIP_DRAW_4",
+  "file": "cards/extreme/faces/prism-FLIP_DRAW_4.svg"
+ },
+ {
+  "id": "c-154",
+  "color": "prism",
+  "symbol": "ROULETTE",
+  "file": "cards/extreme/faces/prism-ROULETTE.svg"
+ },
+ {
+  "id": "c-155",
+  "color": "prism",
+  "symbol": "FLIP_DRAW_4",
+  "file": "cards/extreme/faces/prism-FLIP_DRAW_4.svg"
+ },
+ {
+  "id": "c-156",
+  "color": "prism",
+  "symbol": "ROULETTE",
+  "file": "cards/extreme/faces/prism-ROULETTE.svg"
+ },
+ {
+  "id": "c-157",
+  "color": "prism",
+  "symbol": "DRAW_6",
+  "file": "cards/extreme/faces/prism-DRAW_6.svg"
+ },
+ {
+  "id": "c-158",
+  "color": "prism",
+  "symbol": "DRAW_10",
+  "file": "cards/extreme/faces/prism-DRAW_10.svg"
+ },
+ {
+  "id": "c-159",
+  "color": "prism",
+  "symbol": "DRAW_6",
+  "file": "cards/extreme/faces/prism-DRAW_6.svg"
+ },
+ {
+  "id": "c-160",
+  "color": "prism",
+  "symbol": "DRAW_10",
+  "file": "cards/extreme/faces/prism-DRAW_10.svg"
+ },
+ {
+  "id": "c-161",
+  "color": "prism",
+  "symbol": "DRAW_6",
+  "file": "cards/extreme/faces/prism-DRAW_6.svg"
+ },
+ {
+  "id": "c-162",
+  "color": "prism",
+  "symbol": "DRAW_10",
+  "file": "cards/extreme/faces/prism-DRAW_10.svg"
+ },
+ {
+  "id": "c-163",
+  "color": "prism",
+  "symbol": "DRAW_6",
+  "file": "cards/extreme/faces/prism-DRAW_6.svg"
+ },
+ {
+  "id": "c-164",
+  "color": "prism",
+  "symbol": "DRAW_10",
+  "file": "cards/extreme/faces/prism-DRAW_10.svg"
+ }
+]
