@@ -14,6 +14,28 @@ const PLAYERS: PlayerSeat[] = [
 ];
 
 describe('@playcircle/game-truth-or-dare', () => {
+  it.each([2, 3, 4, 5, 6, 7, 8])('never spins back to the same seat with %i players', count => {
+    const players = Array.from({ length: count }, (_, i) => ({
+      ...PLAYERS[0]!, guestId: 'g' + i, seatId: 's' + i, isHost: i === 0,
+    }));
+    const start = truthOrDareEngine.createInitialState({
+      matchId: 'spin', players, nowMs: 0,
+      config: { group: 'friends', requestedDifficulty: 'normal', selectorMode: 'bottle',
+        totalRounds: 10, scoringEnabled: false, minPlayerAge: 18, preferences: [] },
+    });
+    for (const player of players) {
+      for (const type of ['COMPLETE_PROMPT', 'SKIP_PROMPT'] as const) {
+        const chosen = truthOrDareEngine.applyAction({ ...start, activeSeatId: player.seatId },
+          player.seatId, { type: 'CHOOSE_TYPE', promptType: 'truth', resolvedPromptId: 'friends-normal-truth-01' }, 1);
+        if (!chosen.ok) throw new Error(chosen.message);
+        const result = truthOrDareEngine.applyAction(chosen.state, player.seatId, { type }, 2);
+        if (!result.ok) throw new Error(result.message);
+        expect(players.map(p => p.seatId)).toContain(result.state.activeSeatId);
+        expect(result.state.activeSeatId).not.toBe(player.seatId);
+      }
+    }
+  });
+
   it('ships exactly 240 unique prompts (3 groups x 4 levels x 10 truth + 10 dare)', () => {
     expect(ALL_PROMPTS).toHaveLength(240);
     const ids = new Set(ALL_PROMPTS.map((p) => p.id));

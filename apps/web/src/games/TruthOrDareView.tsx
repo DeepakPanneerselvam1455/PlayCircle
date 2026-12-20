@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef } from 'react';
 import { Check, Flag, RefreshCw, SkipForward, Sparkles } from 'lucide-react';
 import type { TodPlayerView, TodPromptType } from '@playcircle/game-truth-or-dare';
 import {
@@ -37,6 +38,19 @@ export function TruthOrDareView({
   const total = Math.max(1, view.players.length);
   // bottle.svg points straight up (0° = top / seat index 0 at -90° polar angle)
   const targetAngleDeg = (activeIdx / total) * 360;
+  const bottle = useRef<HTMLDivElement>(null);
+  const previousAngle = useRef(0);
+  useLayoutEffect(() => {
+    const from = previousAngle.current;
+    previousAngle.current = targetAngleDeg;
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    const travel = 1080 + (targetAngleDeg - from + 360) % 360;
+    const animation = bottle.current?.animate?.(
+      [{ transform: `rotate(${from}deg)` }, { transform: `rotate(${from + travel}deg)` }],
+      { duration: 1550, easing: 'cubic-bezier(.12,.55,.18,1)' },
+    );
+    return () => animation?.cancel();
+  }, [targetAngleDeg, view.round]);
 
   return (
     <div className="flex flex-1 min-h-0 flex-col lg:flex-row items-center justify-center gap-6 lg:gap-10 py-2">
@@ -97,7 +111,8 @@ export function TruthOrDareView({
 
           {/* Studio emerald glass bottle eased to active seat */}
           <div
-            className="pointer-events-none h-24 w-24 sm:h-28 sm:w-28 transition-transform duration-700 ease-out"
+            ref={bottle}
+            className="pointer-events-none h-24 w-24 sm:h-28 sm:w-28"
             style={{ transform: `rotate(${targetAngleDeg}deg)` }}
             aria-hidden="true"
           >

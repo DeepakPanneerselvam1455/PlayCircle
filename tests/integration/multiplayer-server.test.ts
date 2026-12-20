@@ -1,3 +1,4 @@
+import { RoomSocketClient } from '../../apps/web/src/adapters/roomClient.js';
 import { io, type Socket } from 'socket.io-client';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { PROTOCOL_VERSION } from '../../packages/core/src/index.js';
@@ -33,9 +34,10 @@ describe('PlayCircle 4-player networked server integration', () => {
   });
 
   it('connects 4 isolated clients, enforces turn order, replays duplicate actionSeq, and starts match', async () => {
-    const clients = Array.from({ length: 4 }, () =>
+    const browser = new RoomSocketClient();
+    const clients = [browser.connect(baseUrl), ...Array.from({ length: 3 }, () =>
       io(baseUrl, { transports: ['websocket'], forceNew: true }),
-    );
+    )];
     await Promise.all(clients.map((c) => new Promise<void>((r) => c.once('connect', () => r()))));
 
     try {
@@ -111,6 +113,11 @@ describe('PlayCircle 4-player networked server integration', () => {
         type: 'ROLL_DICE',
         payload: {},
       };
+      const gap = await emitAck(host, 'game:action', { ...rollPayload, actionSeq: 3, actionId: 'gap-test' });
+      expect(gap.code).toBe('STALE_STATE');
+      const sync = await browser.syncGame(roomId, matchId, 0);
+      expect(sync.data?.nextActionSeq).toBe(1);
+      expect(sync.data?.activeSeatId).toBe(created.data?.seatId);
       const firstRoll = await emitAck<{ version: number }>(host, 'game:action', rollPayload);
       expect(firstRoll.ok).toBe(true);
       const replayRoll = await emitAck<{ version: number }>(host, 'game:action', rollPayload);

@@ -1,3 +1,4 @@
+import { createSecureRandomSource } from '@playcircle/core';
 import type {
   EngineOutcome,
   EngineValidationResult,
@@ -109,6 +110,10 @@ export function getEligiblePrompts(
 }
 
 function nextSeat(state: TodState, currentSeatId: string | null): string | null {
+  if (state.config.selectorMode === 'bottle' || state.config.selectorMode === 'random') {
+    const eligible = state.players.filter(player => player.seatId !== currentSeatId);
+    return eligible[createSecureRandomSource().nextInt(0, eligible.length - 1)]?.seatId ?? null;
+  }
   const idx = state.players.findIndex((p) => p.seatId === currentSeatId);
   if (idx === -1) return state.players[0]?.seatId ?? null;
   return state.players[(idx + 1) % state.players.length]?.seatId ?? null;
@@ -168,7 +173,9 @@ export class TruthOrDareEngine
       version: 0,
       phase: 'playing',
       players: params.players,
-      activeSeatId: params.players[0]?.seatId ?? null,
+      activeSeatId: params.config.selectorMode === 'bottle' || params.config.selectorMode === 'random'
+        ? params.players[createSecureRandomSource().nextInt(0, params.players.length - 1)]!.seatId
+        : params.players[0]?.seatId ?? null,
       startedAt: params.nowMs,
       updatedAt: params.nowMs,
       result: null,

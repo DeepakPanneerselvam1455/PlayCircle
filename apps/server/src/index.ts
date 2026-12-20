@@ -720,6 +720,7 @@ export async function createPlayCircleServer(options: PlayCircleServerOptions = 
         ok: true,
         data: {
           version: state.version,
+          activeSeatId: state.activeSeatId,
           nextActionSeq: (seat?.ledger.getLastCommittedSeq() ?? 0) + 1,
           serverNow: Date.now(),
           view: matchHost.getPlayerView(state, id.seatId),

@@ -278,7 +278,7 @@ export function PlayOfflinePage() {
           config: {
             group: todGroup,
             requestedDifficulty: todDifficulty,
-            selectorMode: 'rotating',
+            selectorMode: 'bottle',
             totalRounds: 10,
             scoringEnabled: true,
             minPlayerAge: 18,

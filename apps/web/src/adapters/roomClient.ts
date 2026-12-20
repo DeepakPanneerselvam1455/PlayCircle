@@ -49,6 +49,17 @@ export class RoomSocketClient {
         return;
       }
       const requestId = makeRequestId();
+      if (event === 'game:action' || event === 'game:sync') {
+        if (!this.socket.connected) {
+          resolve({ ok: false, requestId, code: 'DISCONNECTED', message: 'Waiting for connection.' });
+          return;
+        }
+        this.socket.timeout(15000).emit(event, { requestId, protocolVersion: PROTOCOL_VERSION, ...payload },
+          (err: Error | null, response: AckResult<T>) => {
+            resolve(err ? { ok: false, requestId, code: 'SYNC_REQUIRED', message: 'Connection timed out.' } : response);
+          });
+        return;
+      }
       this.socket.emit(
         event,
         { requestId, protocolVersion: PROTOCOL_VERSION, ...payload },
@@ -196,28 +207,25 @@ export class RoomSocketClient {
     type: string,
     payload: Record<string, unknown> = {},
   ) {
-    this.actionSeq += 1;
-    const actionSeq = this.actionSeq;
+    const actionSeq = this.actionSeq + 1;
     const actionId = `act-${Date.now().toString(36)}-${actionSeq}`;
     const res = await this.emitWithAck<{ actionId: string; actionSeq: number; version: number }>(
       'game:action',
       { actionId, roomId, matchId, expectedVersion, actionSeq, type, payload },
     );
-    // If the server rejected the action without committing it to the ledger,
-    // roll back actionSeq so subsequent valid turns never get stuck on STALE_STATE.
-    if (!res.ok && res.code !== 'DISCONNECTED' && res.code !== 'ACTION_CONFLICT' && this.actionSeq === actionSeq) {
-      this.actionSeq = Math.max(0, this.actionSeq - 1);
-    }
+    // Advance only after the server commits. A timeout is reconciled via game:sync.
+    if (res.ok) this.actionSeq = actionSeq;
     return res;
   }
 
-  async syncGame(roomId: string, matchId: string) {
+  async syncGame(roomId: string, matchId: string, lastSeenVersion: number) {
     const res = await this.emitWithAck<{
       version: number;
+      activeSeatId: string | null;
       nextActionSeq: number;
       serverNow: number;
       view: unknown;
-    }>('game:sync', { roomId, matchId });
+    }>('game:sync', { roomId, matchId, lastSeenVersion });
     if (res.ok && res.data && typeof res.data.nextActionSeq === 'number') {
       this.actionSeq = Math.max(0, res.data.nextActionSeq - 1);
     }

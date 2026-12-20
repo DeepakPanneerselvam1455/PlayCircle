@@ -75,7 +75,7 @@ export class MatchHost {
           config: {
             group: (options.group as TodGroup) ?? 'friends',
             requestedDifficulty: (options.difficulty as TodDifficulty) ?? 'normal',
-            selectorMode: 'rotating',
+            selectorMode: 'bottle',
             totalRounds: typeof options.totalRounds === 'number' ? options.totalRounds : 10,
             scoringEnabled: Boolean(options.scoringEnabled),
             minPlayerAge: typeof options.minPlayerAge === 'number' ? options.minPlayerAge : 18,

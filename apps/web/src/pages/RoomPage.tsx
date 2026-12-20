@@ -48,6 +48,8 @@ export function RoomPage({ mode }: RoomPageProps) {
   const [pending, setPending] = useState(false);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const actionLock = useRef(false);
+  const [pendingAction, setPendingAction] = useState<string | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
   const [mySeatId, setMySeatId] = useState<string | null>(null);
   const [room, setRoom] = useState<RoomUpdatePayload | null>(null);
@@ -183,22 +185,25 @@ export function RoomPage({ mode }: RoomPageProps) {
   };
 
   if (gameState && room && room.phase === 'playing') {
-    const canAct = gameState.activeSeatId === mySeatId;
+    const canAct = !pendingAction && gameState.activeSeatId === mySeatId;
     const send = (type: string, payload: Record<string, unknown> = {}) => {
       const client = clientRef.current;
-      if (!client) return;
+      if (!client || actionLock.current) return;
+      actionLock.current = true;
+      setPendingAction(type);
       setActionError(null);
       void client
         .sendAction(room.roomId, gameState.matchId, gameState.version, type, payload)
         .then(async (res) => {
           if (res.ok) return;
           if (res.code === 'STALE_STATE' || res.code === 'SYNC_REQUIRED' || res.code === 'ACTION_CONFLICT') {
-            const synced = await client.syncGame(room.roomId, gameState.matchId);
+            const synced = await client.syncGame(room.roomId, gameState.matchId, gameState.version);
             if (synced.ok && synced.data) {
               setGameState((prev) =>
-                prev
+                prev && prev.matchId === gameState.matchId && prev.version <= synced.data!.version
                   ? {
                       ...prev,
+                      activeSeatId: synced.data!.activeSeatId,
                       version: synced.data?.version ?? prev.version,
                       serverNow: synced.data?.serverNow ?? prev.serverNow,
                       view: synced.data?.view ?? prev.view,
@@ -209,6 +214,11 @@ export function RoomPage({ mode }: RoomPageProps) {
             }
           }
           setActionError(res.message ?? 'Action was rejected. Please try again.');
+        })
+        .catch(() => setActionError('Connection interrupted. Please try again.'))
+        .finally(() => {
+          actionLock.current = false;
+          setPendingAction(null);
         });
     };
 
@@ -235,6 +245,11 @@ export function RoomPage({ mode }: RoomPageProps) {
           setGameState(null);
         }}
       >
+        {pendingAction === 'CHOOSE_TYPE' || pendingAction === 'REPLACE_PROMPT' ? (
+          <div role="status" className="absolute top-16 left-1/2 z-50 -translate-x-1/2 rounded-full bg-black/90 px-4 py-2 text-white motion-safe:animate-pulse">
+            Generating prompt...
+          </div>
+        ) : null}
         {actionError ? (
           <div
             role="alert"
